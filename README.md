@@ -1,54 +1,92 @@
+<p align="center"><img src="docs/media/banner.svg" alt="DYSMANTLE UA, Ukrainian voice and text for the Windows Steam edition" width="100%"></p>
+
 # DYSMANTLE UA
 
-Українська локалізація DYSMANTLE для **Steam 1.4.1.8, Windows x64**. Мод містить 542 озвучені репліки, 5 558 рядків інтерфейсу й субтитрів та окрему гучність озвучки. Пакет охоплює базову гру, Underworld, Doomsday і Pets & Dungeons.
+Unofficial Ukrainian voice-over, interface and subtitles for **DYSMANTLE on Steam**. The project covers the base game, **Underworld**, **Doomsday** and **Pets & Dungeons**.
 
-## Установлення
+![Mod version 1.3.4](docs/media/version.svg) ![Windows x64](docs/media/platform.svg) ![DYSMANTLE Steam 1.4.1.8](docs/media/game.svg)
 
-Закрийте гру й установіть мод через EXE. Для озвучки без українського інтерфейсу зніміть прапорець українського тексту. Натисніть **Запустити через Steam**, виберіть **Play DYSMANTLE with Mods** і ввімкніть **DYSMANTLE UA** у меню **Mods**. Для текстового пакета виберіть **Українська** в налаштуваннях мови. Повзунок **Гучність озвучки** з’явиться на вкладці **Звук** після підключення контролера.
+[![Releases](docs/media/releases.svg)](https://github.com/YaroslavTop1/ua_DYSMANTLE/releases)
+[![Build guide](docs/media/build.svg)](docs/build.md)
+[![Report an issue](docs/media/issues.svg)](https://github.com/YaroslavTop1/ua_DYSMANTLE/issues/new/choose)
 
-[Інструкція інсталятора](installer/README.md) · [Контролер гучності](voice_controls/README.md)
+**English · [Українська](README.uk.md)**
 
-## Що є в репозиторії
+[Features](#features) · [Install](#install-and-update) · [Screenshot](#screenshot) · [Build](#build-and-contribute) · [FAQ](#faq)
 
-| Каталог | Вміст |
-|---|---|
-| `installer/` | Інсталятор Windows, інтерфейс і графічні ресурси |
-| `voice_controls/` і `tests/` | Контролер гучності й автоматизована перевірка 542 шляхів до реплік |
-| `localization/` | Українські сценарії озвучки, редакторські заміни, ігровий XML і шрифти |
-| `work/voice-master/` | Готові українські OGG для повторної збірки |
-| `work/text-fonts/` | Вихідні шрифти Noto та ліцензія SIL OFL |
-| `tools/` | Видобування ресурсів, перевірки й збірка |
+<a name="features"></a>
+## 🎙️ Features
 
-Оригінальне аудіо та таблицю з гри відновлюють локально з власної копії DYSMANTLE. API-ключ, журнали, кеші та локальні EXE не відстежує Git.
+| Feature | What you get |
+| --- | --- |
+| Ukrainian voice-over | **542 clips**, including radio broadcasts, audio logs, story dialogue and DLC recordings |
+| Ukrainian text | **5,558 entries**, including menus, inventory, quests, tooltips and subtitles |
+| Separate voice volume | An in-game **Гучність озвучки** slider for the mod’s voice clips |
+| Voice-only mode | Keep your preferred game language while using Ukrainian voice-over |
+| Windows installer | Steam library detection, a manual folder picker, update and uninstall |
 
-## Збірка з чистої копії
+**Compatibility** · Windows x64, Steam build **1.4.1.8**. The voice controller checks the game binaries before attaching. Text baked into textures, such as signs and newspaper artwork, keeps its original appearance.
 
-Потрібні Windows x64, Python x64, PyInstaller, Frida та штатний компілятор .NET Framework. Для перевірки шрифтів потрібен Pillow, а для тесту повзунка потрібен Node.js. Для збірки з готовими українськими OGG ключ ElevenLabs зайвий.
+<a name="install-and-update"></a>
+## 📦 Install and update
 
-У командах нижче вкажіть каталог вашої Steam-копії версії 1.4.1.8. Команди видобування запускають один раз у чистій робочій копії.
+1. Close DYSMANTLE and download the Windows installer from [GitHub Releases](https://github.com/YaroslavTop1/ua_DYSMANTLE/releases/latest).
+2. Check the detected Steam folder, select the components, and click **Встановити** (Install). Clear the Ukrainian text checkbox for voice-only mode.
+3. Click **Запустити через Steam** (Launch through Steam) in the installer. In Steam, select **Play DYSMANTLE with Mods**.
+4. In the game’s **Mods** menu, enable the **DYSMANTLE UA** entry and click **Apply Mods**. If you installed the text pack, select **Українська** in the language menu.
 
-```powershell
-$game = 'E:\SteamLibrary\steamapps\common\DYSMANTLE'
-$groups = 'ark|audio-logs-archaeological|audio-logs-crown|audio-logs-dlc3|audio-logs-doomsday|audio-logs-underworld|intro|loudspeaker|myths|outro|pet-hub|radio'
-python tools/read_nexus_pak.py "$game/data-localizations.pak" work/local-source-index.csv --out localization/text/source --select '^localizations/en/language\.xml$'
-python tools/read_nexus_pak.py "$game/data-windows.pak" work/local-audio-index.csv --out voice_corpus/audio --select "^sfx/($groups)/.*\.ogg$"
+> [!IMPORTANT]
+> Use **Запустити через Steam** in the installer whenever you want the voice-volume slider. This starts the bundled controller alongside the regular Steam launch. If the Sound tab was already open while the controller attached, reopen it.
 
-python tools/build_voice_controller.py --out work/build/controller
-python tools/build_installer.py --audio work/voice-master --language localization/text/uk --voice-options-game $game --voice-controller work/build/controller --out dist/DYSMANTLE-UA-1.3.4.exe --version 1.3.4
+To update, close the game and run the new installer over the existing mod. To uninstall, close the game and click **Видалити** (Uninstall). The installer checks the mod’s manifest before replacing or removing files.
+
+<a name="screenshot"></a>
+## 🖼️ Screenshot
+
+![DYSMANTLE in-game Sound tab with separate effect, music and Ukrainian voice-volume sliders](docs/media/sound-settings.png)
+
+<a name="build-and-contribute"></a>
+## 🛠️ Build and contribute
+
+The installer uses **C# WinForms**. Python packages the resources and the controller, **Frida and JavaScript** connect the slider to the game’s audio path, and **Squirrel** adds the control to the Nexus options screen.
+
+```mermaid
+flowchart LR
+    A["Ukrainian text, fonts and OGG clips"] --> B["Windows installer"]
+    B --> C["Local DYSMANTLE mod"]
+    B --> D["Voice controller"]
+    C --> E["In-game Sound slider"]
+    E --> D
+    D --> F["Game audio engine"]
 ```
 
-## Перевірки перед комітом
+[Build and verification](docs/build.md) · [Contribution guide](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)
 
-```powershell
-node tests/voice-engine.cjs
-python tools/audit_text_localization.py localization/text/uk/language.xml
-python tools/audit_game_text_glyphs.py localization/text/uk --out work/build/glyph-audit
-git status --short
-git diff --cached --stat
-```
+<a name="faq"></a>
+## 💬 FAQ
 
-Зміни коду, тексту й озвучки фіксуються комітами, після чого їх можна надіслати на GitHub командою `git push`. Інсталятори генеруються в `dist/`.
+<details>
+<summary><strong>Why is the voice slider missing?</strong></summary>
 
-## Авторство
+Check that the mod is enabled, launch through the installer’s Steam button and reopen **Settings → Sound**. The controller may decline to attach to a different game build. Its log is in `%LOCALAPPDATA%\DYSMANTLE-Ukrainian-Voice\voice-volume.log`.
 
-Некомерційний фанатський проєкт для DYSMANTLE від 10tons. Українську озвучку синтезовано за допомогою [ElevenLabs](https://elevenlabs.io/). Для голосового контролера використано Frida, CPython і PyInstaller. Їхні ліцензійні повідомлення додаються до зібраного пакета.
+</details>
+
+<details>
+<summary><strong>Does the slider control radio static or enemy sounds?</strong></summary>
+
+The slider controls the 542 clips listed in the mod’s voice catalog. Radio static, music and other effects use the game’s regular controls. On 1.3.4, radio voice was verified in game at 0%, 50% and 100% while effect volume stayed at 42%.
+
+</details>
+
+<details>
+<summary><strong>What about Steam Overlay and achievements?</strong></summary>
+
+The installer launches through Steam and uses the game’s built-in Mods mode. Steam Overlay was observed loading in a test process with the Valve DLL. Opening the overlay and earning an achievement have not been verified end to end.
+
+</details>
+
+<a name="credits"></a>
+## 💙 Credits
+
+DYSMANTLE is by **10tons**. This is an unofficial fan localization. Ukrainian voices were synthesized with [ElevenLabs](https://elevenlabs.io/). The bundled Noto fonts carry their [SIL Open Font License](work/text-fonts/OFL-NotoSans.txt). Frida, CPython and PyInstaller notices are included in the installer payload.

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title">
+  <title id="title">DYSMANTLE UA — Ukrainian voice and text</title>
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop stop-color="#081220"/>
+      <stop offset=".62" stop-color="#142d49"/>
+      <stop offset="1" stop-color="#263d50"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#fdce63" stop-opacity=".30"/>
+      <stop offset="1" stop-color="#fdce63" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#bfd7ef" stroke-opacity=".075"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="1278" height="418" rx="26" fill="#10243a" stroke="#48647e" stroke-width="2"/>
+  <rect x="2" y="2" width="1276" height="416" rx="24" fill="url(#sky)"/>
+  <rect x="2" y="2" width="1276" height="416" rx="24" fill="url(#grid)"/>
+  <ellipse cx="1040" cy="210" rx="225" ry="180" fill="url(#glow)"/>
+  <path d="M733 337 825 271 895 295 947 258 1041 303 1124 244 1242 333v49H733Z" fill="#16293a"/>
+  <path d="M690 378 813 318 873 342 973 303 1048 342 1144 312 1239 353v29H690Z" fill="#0d1b2a"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#86b9ed" stroke-opacity=".28" stroke-width="2">
+      <circle cx="1029" cy="170" r="115"/><circle cx="1029" cy="170" r="87"/><circle cx="1029" cy="170" r="58"/>
+    </g>
+    <path d="M980 331l49-161 49 161m-86-45h74m-60-45h46m-65 77 70-76m10 76-70-76" stroke="#ffd574" stroke-width="7"/>
+    <path d="M1009 173a20 20 0 0 1 40 0m-65-5a45 45 0 0 1 90 0m-117-8a72 72 0 0 1 144 0" stroke="#71baff" stroke-width="5"/>
+    <path d="M899 351h36m170 0h46" stroke="#86b9ed" stroke-width="3" stroke-opacity=".6"/>
+  </g>
+  <circle cx="1029" cy="173" r="8" fill="#ffd574"/>
+  <path d="M76 101h76" stroke="#70baff" stroke-width="5" stroke-linecap="round"/>
+  <path d="M76 112h76" stroke="#ffd574" stroke-width="5" stroke-linecap="round"/>
+  <text x="74" y="220" fill="#f3f8ff" font-family="Segoe UI, Arial, sans-serif" font-size="94" font-weight="800" letter-spacing="-2">DYSMANTLE<tspan fill="#ffd574"> UA</tspan></text>
+  <text x="78" y="272" fill="#c8daf0" font-family="Segoe UI, Arial, sans-serif" font-size="33">Ukrainian voice &amp; text</text>
+  <text x="78" y="335" fill="#a8c9ec" font-family="Segoe UI, Arial, sans-serif" font-size="20" letter-spacing="3">WINDOWS  •  STEAM EDITION</text>
+</svg>

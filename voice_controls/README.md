@@ -7,8 +7,8 @@
 ## Збірка
 
 ```powershell
-python tools/build_voice_controller.py --out work/build/controller-1.3.1
-python tools/build_installer.py --audio work/voice-master --language localization/text/uk --voice-options-game 'E:/SteamLibrary/steamapps/common/DYSMANTLE' --voice-controller work/build/controller-1.3.1 --out dist/DYSMANTLE-UA-1.3.1.exe --version 1.3.1
+python tools/build_voice_controller.py --out work/build/controller
+python tools/build_installer.py --audio work/voice-master --language localization/text/uk --voice-options-game 'E:/SteamLibrary/steamapps/common/DYSMANTLE' --voice-controller work/build/controller --out dist/DYSMANTLE-UA-1.3.4.exe --version 1.3.4
 ```
 
 Опція `--voice-options-game` додає два файли екрана налаштувань у пакет мода. `--voice-controller` додає автономний контролер, який використовують обидва режими інсталятора. Контролер перевіряє шлях до процесу та SHA-256 обох ігрових бінарних файлів перед підключенням. Із вихідного коду його також можна запустити з Python і Frida, передавши `--pid` або `--wait`.
@@ -20,4 +20,4 @@ python tools/build_installer.py --audio work/voice-master --language localizatio
 3. Перевірити гучність 0%, 50% і 100% на вступі, радіо, аудіожурналах та репліках DLC. Змінити значення під час репліки, а потім виставити гучність ефектів на нуль і перевірити, що репліки чутно, а ефекти стихають. Перевірити збереження гучності після перезапуску і скидання до типового значення.
 4. Перевірити обидва режими інсталятора та штатні функції Steam на чистій Steam-копії. Вимкнути інші моди, що замінюють екран `OptionsUnified`, для перевірки сумісності.
 
-У грі підтверджено появу повзунка та окрему подачу голосу й ефектів на аудіовходи рушія при початкових налаштуваннях. Гучність 0% і 50%, збереження вибору після перезапуску, відкриття Steam Overlay та зарахування досягнень ще потребують приймальної перевірки.
+Гучність 0%, 50% і 100% перевірено в грі на радіоповідомленні про пункти евакуації. Тест контролера охоплює 542 ресурси. Окрема перевірка відтворення в інших сценах, збереження рівня після перезапуску, відкриття Steam Overlay та зарахування досягнень ще потрібна.
