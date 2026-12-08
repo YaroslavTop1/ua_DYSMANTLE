@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+
+<array id="INFO">
+
+ <node id="name" value="Ukrainian" />
+ <node id="name_localized" value="Українська" />
+ <node id="author" value="Українська локалізація DYSMANTLE" />
+ 
+</array>
+
+</root>

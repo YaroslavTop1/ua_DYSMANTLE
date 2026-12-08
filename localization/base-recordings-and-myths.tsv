@@ -1,0 +1,98 @@
+asset	role	text_uk
+sfx/audio-logs-archaeological/GOAL_BASECAMP_1.ogg	abby	Що ж, протигазів немає.
+sfx/audio-logs-archaeological/GOAL_BASECAMP_2.ogg	abby	Мабуть, їх забрали з Прибережної станції під час останнього поповнення запасів.
+sfx/audio-logs-archaeological/GOAL_BASECAMP_3.ogg	abby	А ще повідомили про якесь дивне явище в глибині джунглів. Цікаво.
+sfx/audio-logs-archaeological/GOAL_BASECAMP_4.ogg	abby	Вирушаймо туди. Тільки зазирнемо на ділянку Б, глянути на щойно знайдений артефакт.
+sfx/audio-logs-archaeological/GOAL_BEACHHEAD_MESSAGE_1.ogg	abby	З Прибережної станції, схоже, пішли поспіхом. Куди вони могли подітися?
+sfx/audio-logs-archaeological/GOAL_BEACHHEAD_MESSAGE_2.ogg	abby	Майже всі речі лишили на місці. Та протигазів ніде не видно.
+sfx/audio-logs-archaeological/GOAL_BEACHHEAD_MESSAGE_3.ogg	abby	Доповнення. Знайшла щоденник Вільяма. Це дуже тривожно. Навіщо вони це зробили?
+sfx/audio-logs-archaeological/GOAL_BEACHHEAD_MESSAGE_4.ogg	abby	Треба йти за ними.
+sfx/audio-logs-archaeological/GOAL_BEACHHEAD_MESSAGE_5.ogg	abby	Підемо річкою на північ. Вона виведе нас повз храм до їхнього нового табору.
+sfx/audio-logs-archaeological/GOAL_DIG_SITE_B_1.ogg	abby	Архітектура й знахідки на ділянці Б точно такі самі, як у каньйоні.
+sfx/audio-logs-archaeological/GOAL_DIG_SITE_B_2.ogg	abby	Серед артефактів є торбинка дрібних намистин, що світяться. Точнісінько такі, як у маминому намисті.
+sfx/audio-logs-archaeological/GOAL_DIG_SITE_B_3.ogg	abby	Виходить… вона таки мала рацію.
+sfx/audio-logs-archaeological/GOAL_DIG_SITE_B_4.ogg	abby	Я відберу кількох людей, і ми підемо вглиб джунглів.
+sfx/audio-logs-archaeological/GOAL_DIG_SITE_B_5.ogg	abby	Не знаю, чи варто хвилюватися, та зв’язок із Прибережною станцією зник.
+sfx/audio-logs-archaeological/GOAL_RESTING_PLACE_MESSAGE_1.ogg	abby	Я сама. Мене тяжко поранено.
+sfx/audio-logs-archaeological/GOAL_RESTING_PLACE_MESSAGE_2.ogg	abby	Сподіваюся, Корона отримала звістку й допомога вже в дорозі.
+sfx/audio-logs-archaeological/GOAL_RESTING_PLACE_MESSAGE_3.ogg	abby	Боюся, усі мої колеги загинули. Не слід було сюди йти.
+sfx/audio-logs-archaeological/GOAL_RESTING_PLACE_MESSAGE_4.ogg	abby	Доповнення. Я досі сама й чекаю. Якщо хтось знайде цей запис, прошу, слухайте уважно.
+sfx/audio-logs-archaeological/GOAL_RESTING_PLACE_MESSAGE_5.ogg	abby	Тепер мені все ясно. Ми випустили це. Там, у піраміді.
+sfx/audio-logs-archaeological/GOAL_RESTING_PLACE_MESSAGE_6.ogg	abby	Коли я помру, зі мною буде те саме?
+sfx/audio-logs-archaeological/GOAL_TEMPLE_PASS_MESSAGE_1.ogg	abby	Ми на Храмовому перевалі.
+sfx/audio-logs-archaeological/GOAL_TEMPLE_PASS_MESSAGE_2.ogg	abby	Дуже цікава архітектура. Схоже, всередині навіть є якісь примітивні механізми!
+sfx/audio-logs-archaeological/GOAL_TEMPLE_PASS_MESSAGE_3.ogg	abby	Поки не видно, як пройти далі, та ми певні, що скоро знайдемо вихід.
+sfx/audio-logs-archaeological/GOAL_TEMPLE_PASS_MESSAGE_4.ogg	abby	Доповнення. Помітили, що наші годинники дивно показують час.
+sfx/audio-logs-archaeological/GOAL_TEMPLE_PASS_MESSAGE_5.ogg	abby	Наче якась аномалія змінює сам плин часу. Хоча, може, це просто перевтома.
+sfx/audio-logs-archaeological/GOAL_VOLCANO_PATH_ENTRANCE_MESSAGE_1.ogg	abby	Табір покинутий і занедбаний. Протигазів немає. Як же це дратує.
+sfx/audio-logs-archaeological/GOAL_VOLCANO_PATH_ENTRANCE_MESSAGE_2.ogg	abby	Люди зі станції, схоже, стали тут табором, а потім пішли Скелястою стежкою. Ідемо за ними.
+sfx/audio-logs-archaeological/GOAL_VOLCANO_PATH_ENTRANCE_MESSAGE_3.ogg	abby	Ще одне. Відколи ми йдемо цими хащами, відчуваю якусь незвичну тривогу.
+sfx/audio-logs-archaeological/GOAL_VOLCANO_PATH_ENTRANCE_MESSAGE_4.ogg	abby	Невже я божеволію?
+sfx/audio-logs-archaeological/INTRODUCTIONS_1.ogg	abby	Перевірка звуку. Це Джудіт Ебіґейл Сьюзен Джеймс, Королівська археологічна експедиція.
+sfx/audio-logs-archaeological/INTRODUCTIONS_2.ogg	abby	Починаємо дослідження в каньйоні.
+sfx/audio-logs-archaeological/INTRODUCTIONS_3.ogg	abby	Головна знахідка — велика споруда у формі піраміди. На верхівці, схоже, є вхід.
+sfx/audio-logs-archaeological/INTRODUCTIONS_4.ogg	abby	Завтра виспимось і роздивимося все ближче. Не можу дочекатися.
+sfx/audio-logs-archaeological/MYTH_TABLETS_1.ogg	abby	Ці кам’яні таблички, певно, розповідають давню легенду. Але знаки на них ніби зішкребли.
+sfx/audio-logs-archaeological/MYTH_TABLETS_2.ogg	abby	Поблизу цього місця наша апаратура раз по раз дає збій.
+sfx/audio-logs-archaeological/MYTH_TABLETS_3.ogg	abby	І ще. Вночі навколо кам’яного кільця моторошне сяйво. Джерела не видно, а світло є.
+sfx/audio-logs-archaeological/MYTH_TABLETS_4.ogg	abby	Треба сюди повернутися. Певна, що знаки можна відновити й прочитати легенду.
+sfx/audio-logs-archaeological/PYRAMID_CYANIDE_GAS_1.ogg	abby	Нотатки про піраміду. Уночі, присягаюся, ми чули крик про допомогу зсередини. Моторошно.
+sfx/audio-logs-archaeological/PYRAMID_CYANIDE_GAS_2.ogg	abby	Команда так злякалася, що ми вирішили перестрахуватися й заповнили піраміду отруйним газом, перш ніж увійти.
+sfx/audio-logs-archaeological/PYRAMID_CYANIDE_GAS_3.ogg	abby	Голоси наче стихли. Мабуть, то були якісь дикі тварини.
+sfx/audio-logs-archaeological/PYRAMID_CYANIDE_GAS_4.ogg	abby	Доповнення. Чекаємо дві доби, та газ чомусь не розсіюється.
+sfx/audio-logs-archaeological/PYRAMID_CYANIDE_GAS_5.ogg	abby	Дивно. Але на цьому острові ми бачили й дивніше.
+sfx/audio-logs-archaeological/PYRAMID_CYANIDE_GAS_6.ogg	abby	Перш ніж заходити, треба взяти протигази з табору в джунглях.
+sfx/audio-logs-archaeological/SIGNATURE.ogg	abby	Джудіт Ебіґейл Сьюзен Джеймс, Королівська археологічна експедиція.
+sfx/audio-logs-archaeological/SIGNATURE_SHORT.ogg	abby	Еббі, кінець зв’язку.
+sfx/audio-logs-archaeological/SIGNATURE_SHORT_1.ogg	abby	Еббі, кінець зв’язку.
+sfx/audio-logs-archaeological/SIGNATURE_SHORT_2.ogg	abby	Еббі, кінець зв’язку.
+sfx/audio-logs-archaeological/SIGNATURE_SHORT_3.ogg	abby	Це Еббі.
+sfx/audio-logs-archaeological/SIGNATURE_SHORT_4.ogg	abby	Це Еббі.
+sfx/audio-logs-archaeological/SIGNATURE_SHORT_5.ogg	abby	Еббі. Кінець.
+sfx/audio-logs-archaeological/SIGNATURE_SHORT_6.ogg	abby	Еббі, кінець запису.
+sfx/audio-logs-archaeological/SIGNATURE_SHORT_7.ogg	abby	Еббі.
+sfx/myths/MYTH_01_1.ogg	myth	Усе почалося, коли з неба впала Велика Блакитна Сльоза.
+sfx/myths/MYTH_01_2.ogg	myth	Вона з громом ударила в Матір-Землю і розверзла її.
+sfx/myths/MYTH_01_3.ogg	myth	Так до нас прийшла мана. Солодкий і гіркий дар небес.
+sfx/myths/MYTH_02_1.ogg	myth	З небес зійшов до нас Однорукий Король, що приніс великі знання.
+sfx/myths/MYTH_02_2.ogg	myth	Ми привітали короля в нашому племені. Прийняли його, як свого.
+sfx/myths/MYTH_03_1.ogg	myth	Однорукий Король навчив нас користуватися маною. Ми навчилися творити великі речі.
+sfx/myths/MYTH_03_2.ogg	myth	Та лише король умів чаклувати без мани. Чому ж він нас цього не навчив?
+sfx/myths/MYTH_04_1.ogg	myth	Тисячу років плем’я процвітало.
+sfx/myths/MYTH_04_2.ogg	myth	Ми зводили величні міста й славили Однорукого Короля.
+sfx/myths/MYTH_04_3.ogg	myth	Та не слід було цього робити.
+sfx/myths/MYTH_05_1.ogg	myth	А тоді прийшов жахливий Мор.
+sfx/myths/MYTH_05_2.ogg	myth	Він забрав багатьох із нас. Та ми боремося.
+sfx/myths/MYTH_05_3.ogg	myth	Чому ж Мор не торкнувся Однорукого Короля?
+sfx/myths/MYTH_05_4.ogg	myth	Чи не король накликав його на нас?
+sfx/myths/MYTH_06_1.ogg	myth	Мудрі старійшини стали перед Одноруким Королем.
+sfx/myths/MYTH_06_2.ogg	myth	«Ти накликав це на нас, — мовили старійшини. — Ти і є Мор».
+sfx/myths/MYTH_06_3.ogg	myth	Однорукий Король намагався обманути мудрих старійшин, та йому не повірили.
+sfx/myths/MYTH_06_4.ogg	myth	Його засудили до смерті.
+sfx/myths/MYTH_07_1.ogg	myth	Хоробрі воїни схопили Однорукого Короля, поки він спав.
+sfx/myths/MYTH_07_2.ogg	myth	Короля скинули в Найглибшу Безодню острова. Ми всі бачили.
+sfx/myths/MYTH_07_3.ogg	myth	Тепер Мор мав скінчитися. Чи не так?
+sfx/myths/MYTH_08_1.ogg	myth	Та коли ми повернулися до селища, король уже чекав на нас.
+sfx/myths/MYTH_08_2.ogg	myth	«Я прощаю вас», — мовив Безсмертний Король.
+sfx/myths/MYTH_08_3.ogg	myth	Та ми більше не вірили його брехні й підступам. Він — Змій.
+sfx/myths/MYTH_08_4.ogg	myth	Тепер мудрі старійшини знали, що робити.
+sfx/myths/MYTH_09_1.ogg	myth	Ми звели велику піраміду-гробницю.
+sfx/myths/MYTH_09_2.ogg	myth	Із важким серцем ми поховали Безсмертного Короля в глибині гробниці.
+sfx/myths/MYTH_09_3.ogg	myth	Заживо, бо померти він не може.
+sfx/myths/MYTH_09_4.ogg	myth	Тихими ночами звідти досі долинають крики Безсмертного Короля.
+sfx/myths/MYTH_09_5.ogg	myth	Королю звідти не вибратися.
+sfx/myths/MYTH_09_6.ogg	myth	Та нам лишалося зробити ще дещо.
+sfx/myths/MYTH_10_1.ogg	myth	«Жодному з нащадків короля вірити не можна», — мовили старійшини.
+sfx/myths/MYTH_10_2.ogg	myth	Усіх жінок і дітей його роду вигнали з острова й віддали на волю моря.
+sfx/myths/MYTH_10_3.ogg	myth	Усіх чоловіків із королівського роду живцем поховали в окремих гробницях.
+sfx/myths/MYTH_10_4.ogg	myth	Пролилося чимало сліз. Та ми мусимо вберегтися від тих самих помилок.
+sfx/myths/MYTH_10_5.ogg	myth	Ми здолаємо Мор.
+sfx/myths/MYTH_TOMB_01_1.ogg	myth	Тут спочиває Безсмертний Король.
+sfx/myths/MYTH_TOMB_01_2.ogg	myth	Хай його очі більше не бачать.
+sfx/myths/MYTH_TOMB_01_3.ogg	myth	Бо все пропаде, якщо він знову погляне на наш невинний народ.
+sfx/myths/MYTH_TOMB_02_1.ogg	myth	Тут спочиває Безсмертний Король.
+sfx/myths/MYTH_TOMB_02_2.ogg	myth	Хай він більше не ходить.
+sfx/myths/MYTH_TOMB_02_3.ogg	myth	Бо все пропаде, якщо він знову ступить на землю.
+sfx/myths/MYTH_TOMB_03_1.ogg	myth	Тут спочиває Безсмертний Король.
+sfx/myths/MYTH_TOMB_03_2.ogg	myth	Хай він більше не говорить.
+sfx/myths/MYTH_TOMB_03_3.ogg	myth	Бо все пропаде, якщо він знову отруїть повітря своєю брехнею.

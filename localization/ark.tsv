@@ -1,0 +1,90 @@
+asset	role	text_uk
+sfx/ark/ARK_COMPLETION_POST.ogg	ark	У відсотках.
+sfx/ark/ARK_COMPLETION_PRE.ogg	ark	Готовність Ковчега.
+sfx/ark/ARK_LEVEL_2_ACCESSIBLE.ogg	ark	Другий рівень Ковчега відкрито. Вітаю.
+sfx/ark/ARK_LEVEL_4_ARTEFACT_1.ogg	ark	Буй, приблизно дев’яності роки. Зроблений із металу, ймовірно заліза. Червоний, подекуди роз’їдений морською водою.
+sfx/ark/ARK_LEVEL_4_ARTEFACT_2.ogg	ark	Рятувальний круг, приблизно дев’яносто третій рік. Пластик. Червоний із білими смугами, обв’язаний коричневою мотузкою.
+sfx/ark/ARK_LEVEL_4_ARTEFACT_3.ogg	ark	Якір, приблизно дев’яносто перший рік. Вольфрамовий. Червоний.
+sfx/ark/ARK_LEVEL_4_COLLECTION_1.ogg	ark	Це кінець. І початок.
+sfx/ark/ARK_LEVEL_4_COLLECTION_2.ogg	ark	Вітаю в моїй приватній колекції.
+sfx/ark/ARK_LEVEL_4_COLLECTION_3.ogg	ark	Цих речей не мало б існувати. Їм не місце в цій реальності.
+sfx/ark/ARK_LEVEL_4_COLLECTION_4.ogg	ark	Вони червоні.
+sfx/ark/ARK_LEVEL_4_COLLECTION_5.ogg	ark	Зараз це дивує, та після аварійної посадки все стане зрозуміло.
+sfx/ark/ARK_LEVEL_4_COLLECTION_6.ogg	ark	Це буде велично. Саме так, як я передбачив.
+sfx/ark/CATEGORY_EARLY_MATERIALS_1.ogg	ark	Ми поступово розвивалися. Почали розуміти, що ми більше, ніж просто частина природи.
+sfx/ark/CATEGORY_EARLY_MATERIALS_2.ogg	ark	Зробивши перші примітивні знаряддя й одяг, ми виокремилися.
+sfx/ark/CATEGORY_EARLY_MATERIALS_3.ogg	ark	У цих зразках — усе, з чого почалася історія людства.
+sfx/ark/CATEGORY_EARLY_MATERIALS_4.ogg	ark	Будь ласка, здайте матеріали заради майбутнього людства.
+sfx/ark/CATEGORY_EDIBLES_1.ogg	ark	Цивілізація постала з появою землеробства.
+sfx/ark/CATEGORY_EDIBLES_2.ogg	ark	Урожай із землі дав нам змогу процвітати.
+sfx/ark/CATEGORY_EDIBLES_3.ogg	ark	Усі зразки в цій колекції їстівні.
+sfx/ark/CATEGORY_EDIBLES_4.ogg	ark	Не їжте їх. Здайте до сховища.
+sfx/ark/CATEGORY_EXOTIC_MATERIALS_1.ogg	ark	Ми підкорили природу своїй волі й досягли небаченого добробуту.
+sfx/ark/CATEGORY_EXOTIC_MATERIALS_2.ogg	ark	На відміну від давніх алхіміків, ми вміємо перетворювати матерію на незвичайні речовини.
+sfx/ark/CATEGORY_EXOTIC_MATERIALS_3.ogg	ark	Ці зразки — сходинки на шляху за межі відомого.
+sfx/ark/CATEGORY_EXOTIC_MATERIALS_4.ogg	ark	Здайте зразки, щоб після кінця ми продовжили з того місця, де зупинилися.
+sfx/ark/CATEGORY_GATHERABLES_1.ogg	ark	Коли людство було молодим, ми не відділяли себе від природи.
+sfx/ark/CATEGORY_GATHERABLES_2.ogg	ark	Ми жили просто й щасливо, користуючись її щедрими дарами.
+sfx/ark/CATEGORY_GATHERABLES_3.ogg	ark	Усі зразки в цій колекції можна знайти в природі.
+sfx/ark/CATEGORY_GATHERABLES_4.ogg	ark	Збирайте їх і складайте тут дбайливо та з повагою.
+sfx/ark/CATEGORY_METALS_1.ogg	ark	Навчившись обробляти найтвердіші матеріали, ми сягнули самого неба.
+sfx/ark/CATEGORY_METALS_2.ogg	ark	Вежі зі сталі й скла, кожна більша за деякі давні міста.
+sfx/ark/CATEGORY_METALS_3.ogg	ark	Ці зразки гарантують нашу безпеку в прийдешню добу.
+sfx/ark/CATEGORY_METALS_4.ogg	ark	Здайте їх, щоб людство могло вижити.
+sfx/ark/CATEGORY_NATURAL_RESOURCES_1.ogg	ark	Нас швидко більшало, і наші потреби вже не обмежувались їжею.
+sfx/ark/CATEGORY_NATURAL_RESOURCES_2.ogg	ark	Ми шукали матеріали по всьому світу. Зводили будинки. Міста.
+sfx/ark/CATEGORY_NATURAL_RESOURCES_3.ogg	ark	З цих матеріалів збудована наша цивілізація.
+sfx/ark/CATEGORY_NATURAL_RESOURCES_4.ogg	ark	Здайте їх, щоб у наступного покоління був шанс.
+sfx/ark/COLLECTION_COMPLETION_PRE.ogg	ark	Готовність колекції.
+sfx/ark/COMPLETE_1.ogg	ark	Ковчег готовий.
+sfx/ark/COMPLETE_2.ogg	ark	Дякую всім добровольцям.
+sfx/ark/COMPLETE_3.ogg	ark	Вечірка буде на другому рівні.
+sfx/ark/COMPLETE_4.ogg	ark	Будуть закуски й напої, а гурт наживо зіграє мою улюблену пісню.
+sfx/ark/COMPLETE_5.ogg	ark	Я сам її написав.
+sfx/ark/COMPLETE_NOT_YET_1.ogg	ark	Ковчег майже готовий. Продовжуйте в тому ж дусі.
+sfx/ark/COMPLETE_NOT_YET_2.ogg	ark	Нагадую всім добровольцям: на вас чекає вечірка.
+sfx/ark/COMPLETE_NOT_YET_3.ogg	ark	На другому рівні, щойно Ковчег буде готовий.
+sfx/ark/COMPLETE_NOT_YET_4.ogg	ark	Буде на що подивитися.
+sfx/ark/DAY_POST.ogg	ark	Після вознесіння.
+sfx/ark/DAY_PRE.ogg	ark	День.
+sfx/ark/INTRO_1.ogg	ark	Як я й передбачив, світу лишилося мінус дев’ятсот дев’яносто дев’ять днів.
+sfx/ark/INTRO_2.ogg	ark	Наближається Потоп.
+sfx/ark/INTRO_3.ogg	ark	Завдяки невтомним добровольцям ми зберігаємо світ, яким його знаємо.
+sfx/ark/INTRO_4.ogg	ark	Зразок за зразком ми наповнюємо архіви рештками нашої доби.
+sfx/ark/INTRO_5.ogg	ark	Завдання величезне, та ми впораємося.
+sfx/ark/LIGHTS_ON_1.ogg	ark	Хай буде світло.
+sfx/ark/MOVE_FORWARD.ogg	ark	Пройдіть до наступної колекції.
+sfx/ark/MOVE_FORWARD_FINAL.ogg	ark	Пройдіть до останнього відділу.
+sfx/ark/NUMBER-0.ogg	ark	Нуль.
+sfx/ark/NUMBER-1.ogg	ark	Один.
+sfx/ark/NUMBER-10.ogg	ark	Десять.
+sfx/ark/NUMBER-100.ogg	ark	Сто.
+sfx/ark/NUMBER-11.ogg	ark	Одинадцять.
+sfx/ark/NUMBER-12.ogg	ark	Дванадцять.
+sfx/ark/NUMBER-13.ogg	ark	Тринадцять.
+sfx/ark/NUMBER-14.ogg	ark	Чотирнадцять.
+sfx/ark/NUMBER-15.ogg	ark	П’ятнадцять.
+sfx/ark/NUMBER-16.ogg	ark	Шістнадцять.
+sfx/ark/NUMBER-17.ogg	ark	Сімнадцять.
+sfx/ark/NUMBER-18.ogg	ark	Вісімнадцять.
+sfx/ark/NUMBER-19.ogg	ark	Дев’ятнадцять.
+sfx/ark/NUMBER-2.ogg	ark	Два.
+sfx/ark/NUMBER-20.ogg	ark	Двадцять.
+sfx/ark/NUMBER-3.ogg	ark	Три.
+sfx/ark/NUMBER-30.ogg	ark	Тридцять.
+sfx/ark/NUMBER-4.ogg	ark	Чотири.
+sfx/ark/NUMBER-40.ogg	ark	Сорок.
+sfx/ark/NUMBER-5.ogg	ark	П’ять.
+sfx/ark/NUMBER-50.ogg	ark	П’ятдесят.
+sfx/ark/NUMBER-6.ogg	ark	Шість.
+sfx/ark/NUMBER-60.ogg	ark	Шістдесят.
+sfx/ark/NUMBER-7.ogg	ark	Сім.
+sfx/ark/NUMBER-70.ogg	ark	Сімдесят.
+sfx/ark/NUMBER-8.ogg	ark	Вісім.
+sfx/ark/NUMBER-80.ogg	ark	Вісімдесят.
+sfx/ark/NUMBER-9.ogg	ark	Дев’ять.
+sfx/ark/NUMBER-90.ogg	ark	Дев’яносто.
+sfx/ark/NUMBER-MINUS.ogg	ark	Мінус.
+sfx/ark/PERCENT_COMPLETE.ogg	ark	У відсотках.
+sfx/ark/SAMPLES_DEPOSITED_POST.ogg	ark	Стільки зразків здано.
+sfx/ark/WELCOME_1.ogg	ark	Вітаю в Ковчезі.

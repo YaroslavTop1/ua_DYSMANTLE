@@ -1,0 +1,28 @@
+# Local credentials and overrides
+*.env
+*.env.*
+.env
+.env.*
+
+# Original DYSMANTLE resources, machine caches and release builds
+/localization/text/source/
+/voice_corpus/audio/
+/voice_corpus/references/
+/voice_corpus/text_sources.tsv
+/voice_corpus/verification.json
+/localization/english-transcription-draft.tsv
+/localization/text/uk/model-cache.json
+/localization/text/uk/reverse-cache.json
+/localization/text/uk/back-translation.review.jsonl
+/dist/
+/work/*
+!/work/voice-master/
+!/work/text-fonts/
+
+# Python and editor state
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.vscode/
+.idea/

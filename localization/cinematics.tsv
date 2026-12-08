@@ -1,0 +1,17 @@
+asset	role	text_uk
+sfx/intro/INTRO_0.ogg	narrator	Усі ми робимо те, що мусимо, аби вижити… Аби просто існувати…
+sfx/intro/INTRO_1.ogg	narrator	Коли наш світ почав розвалюватися, я був готовий.
+sfx/intro/INTRO_2.ogg	narrator	У підземному сховищі були запаси їжі й усього необхідного.
+sfx/intro/INTRO_3.ogg	narrator	Але то було багато років тому. Тепер нічого не лишилося.
+sfx/intro/INTRO_4.ogg	narrator	Не знаю, що чекає на мене нагорі, але тут залишатися не можу.
+sfx/intro/INTRO_5.ogg	narrator	Знаю лише, що на сході має бути пункт евакуації.
+sfx/intro/INTRO_6.ogg	narrator	Треба туди дістатися. Треба вибратися з цього клятого острова.
+sfx/outro/OUTRO_1.ogg	narrator	Отак я й вибрався… І залишив усе позаду.
+sfx/outro/OUTRO_2.ogg	narrator	Знову.
+sfx/outro/OUTRO_3.ogg	narrator	Щоправда, сталася аварія.
+sfx/outro/OUTRO_4.ogg	narrator	Збій двигуна рятувальної капсули.
+sfx/outro/OUTRO_5.ogg	narrator	Я втратив руку.
+sfx/outro/OUTRO_6.ogg	narrator	Та це був лише початок…
+sfx/radio/radio-sent-from-crown-station.ogg	broadcaster	Це автоматичний запис зі станції К-23, станції Корони.
+sfx/radio/SAFE_TRANSIT.ogg	broadcaster	Щойно буде змога, ми забезпечимо безпечний проїзд для всіх.
+sfx/radio/EVACUATION_STATUS.ogg	broadcaster	Увесь справний евакуаційний транспорт уже вирушив. Зберігайте спокій і чекайте на ремонт.

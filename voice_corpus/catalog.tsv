@@ -1,0 +1,574 @@
+﻿asset	category	audio_class	duration_s	channels	rate_hz	sample_frames	text_status	text_en	source	method
+sfx/ark/ARK_COMPLETION_POST.ogg	ark	speech	1.223084	1	44100	53938	review-audio			
+sfx/ark/ARK_COMPLETION_PRE.ogg	ark	speech	1.195510	1	44100	52722	review-audio			
+sfx/ark/ARK_LEVEL_2_ACCESSIBLE.ogg	ark	speech	3.669909	1	44100	161843	matched	The Ark Level 2 is now accessible. Welcome.	dysmantle/ark.xml	xml-sequence
+sfx/ark/ARK_LEVEL_4_ARTEFACT_1.ogg	ark	speech	8.399252	1	44100	370407	matched	Buoy, circa 1990s. Constructed from metal, likely iron. Red, with parts corroded by seawater.	dysmantle/ark.xml	xml-sequence
+sfx/ark/ARK_LEVEL_4_ARTEFACT_2.ogg	ark	speech	9.209796	1	44100	406152	matched	Life preserver, circa 1993. Crafted from plastic. Red with white stripes, featuring a brown rope tied around it.	dysmantle/ark.xml	xml-sequence
+sfx/ark/ARK_LEVEL_4_ARTEFACT_3.ogg	ark	speech	5.247619	1	44100	231420	matched	Anchor, circa 1991. Made of tungsten. Red.	dysmantle/ark.xml	xml-sequence
+sfx/ark/ARK_LEVEL_4_COLLECTION_1.ogg	ark	speech	2.500454	1	44100	110270	matched	This is the end, and the beginning.	dysmantle/ark.xml	xml-sequence
+sfx/ark/ARK_LEVEL_4_COLLECTION_2.ogg	ark	speech	2.244490	1	44100	98982	matched	Welcome to my private collection.	dysmantle/ark.xml	xml-sequence
+sfx/ark/ARK_LEVEL_4_COLLECTION_3.ogg	ark	speech	4.548050	1	44100	200569	matched	These objects shouldn't exist. They are misplaced in this reality.	dysmantle/ark.xml	xml-sequence
+sfx/ark/ARK_LEVEL_4_COLLECTION_4.ogg	ark	speech	1.476621	1	44100	65119	matched	They are red.	dysmantle/ark.xml	xml-sequence
+sfx/ark/ARK_LEVEL_4_COLLECTION_5.ogg	ark	speech	4.193673	1	44100	184941	matched	It may seem confusing, but it will all make sense after the Crashlanding.	dysmantle/ark.xml	xml-sequence
+sfx/ark/ARK_LEVEL_4_COLLECTION_6.ogg	ark	speech	4.252744	1	44100	187546	matched	It will be glorious. Exactly as I have foreseen.	dysmantle/ark.xml	xml-sequence
+sfx/ark/CATEGORY_EARLY_MATERIALS_1.ogg	ark	speech	6.427755	1	44100	283464	matched	We slowly evolved. We started to understand that we were something more than just a part of nature.	dysmantle/ark.xml	xml-sequence
+sfx/ark/CATEGORY_EARLY_MATERIALS_2.ogg	ark	speech	5.239660	1	44100	231069	matched	By creating the first primitive tools and clothes, we set ourselves apart.	dysmantle/ark.xml	xml-sequence
+sfx/ark/CATEGORY_EARLY_MATERIALS_3.ogg	ark	speech	4.569501	1	44100	201515	matched	The samples in this collection are the ingredients of the dawn of humanity.	dysmantle/ark.xml	xml-sequence
+sfx/ark/CATEGORY_EARLY_MATERIALS_4.ogg	ark	speech	4.417166	1	44100	194797	matched	Now kindly deposit the materials for the future of mankind.	dysmantle/ark.xml	xml-sequence
+sfx/ark/CATEGORY_EDIBLES_1.ogg	ark	speech	4.378844	1	44100	193107	matched	The rise of civilization was sparked by the invention of agriculture.	dysmantle/ark.xml	xml-sequence
+sfx/ark/CATEGORY_EDIBLES_2.ogg	ark	speech	4.118912	1	44100	181644	matched	By harvesting the land, we were able to thrive.	dysmantle/ark.xml	xml-sequence
+sfx/ark/CATEGORY_EDIBLES_3.ogg	ark	speech	2.823424	1	44100	124513	matched	The samples in this collection are all edible.	dysmantle/ark.xml	xml-sequence
+sfx/ark/CATEGORY_EDIBLES_4.ogg	ark	speech	3.499751	1	44100	154339	matched	Do not eat. Deposit instead.	dysmantle/ark.xml	xml-sequence
+sfx/ark/CATEGORY_EXOTIC_MATERIALS_1.ogg	ark	speech	6.035782	1	44100	266178	matched	We have bent nature to our will and in the process have created unimaginable prosperity.	dysmantle/ark.xml	xml-sequence
+sfx/ark/CATEGORY_EXOTIC_MATERIALS_2.ogg	ark	speech	6.288866	1	44100	277339	matched	Unlike the alchemists of old, we now have the power to transmute matter into exotic materials.	dysmantle/ark.xml	xml-sequence
+sfx/ark/CATEGORY_EXOTIC_MATERIALS_3.ogg	ark	speech	4.594966	1	44100	202638	matched	The samples in this collection are the stepping stones on the path to beyond.	dysmantle/ark.xml	xml-sequence
+sfx/ark/CATEGORY_EXOTIC_MATERIALS_4.ogg	ark	speech	5.529592	1	44100	243855	matched	Lay down the samples, so that after the end, we can continue from where we left off.	dysmantle/ark.xml	xml-sequence
+sfx/ark/CATEGORY_GATHERABLES_1.ogg	ark	speech	5.165170	1	44100	227784	matched	When mankind was still young, we did not differentiate ourselves from nature.	dysmantle/ark.xml	xml-sequence
+sfx/ark/CATEGORY_GATHERABLES_2.ogg	ark	speech	4.659864	1	44100	205500	matched	We lived a simple and blissful life, enjoying the bounties of the earth.	dysmantle/ark.xml	xml-sequence
+sfx/ark/CATEGORY_GATHERABLES_3.ogg	ark	speech	3.789660	1	44100	167124	matched	The samples in this collection are all found in nature.	dysmantle/ark.xml	xml-sequence
+sfx/ark/CATEGORY_GATHERABLES_4.ogg	ark	speech	3.719501	1	44100	164030	matched	Gather and deposit them here with care and respect.	dysmantle/ark.xml	xml-sequence
+sfx/ark/CATEGORY_METALS_1.ogg	ark	speech	4.953673	1	44100	218457	matched	By refining the hardest of materials, we were able to touch the sky itself.	dysmantle/ark.xml	xml-sequence
+sfx/ark/CATEGORY_METALS_2.ogg	ark	speech	5.762744	1	44100	254137	matched	Towers of steel and glass, larger by themselves than some cities of old.	dysmantle/ark.xml	xml-sequence
+sfx/ark/CATEGORY_METALS_3.ogg	ark	speech	4.392245	1	44100	193698	matched	The samples in this collection will ensure our safety in the coming age.	dysmantle/ark.xml	xml-sequence
+sfx/ark/CATEGORY_METALS_4.ogg	ark	speech	3.995964	1	44100	176222	matched	Deposit them for the continued survival of mankind.	dysmantle/ark.xml	xml-sequence
+sfx/ark/CATEGORY_NATURAL_RESOURCES_1.ogg	ark	speech	5.707619	1	44100	251706	matched	As our numbers rapidly multiplied, so did our needs beyond just nourishing ourselves.	dysmantle/ark.xml	xml-sequence
+sfx/ark/CATEGORY_NATURAL_RESOURCES_2.ogg	ark	speech	5.785964	1	44100	255161	matched	We scoured the earth of materials. We built homes. Towns.	dysmantle/ark.xml	xml-sequence
+sfx/ark/CATEGORY_NATURAL_RESOURCES_3.ogg	ark	speech	4.482245	1	44100	197667	matched	The samples in this collection are building blocks of our civilization.	dysmantle/ark.xml	xml-sequence
+sfx/ark/CATEGORY_NATURAL_RESOURCES_4.ogg	ark	speech	3.805079	1	44100	167804	matched	Deposit them, so the next generation has a chance.	dysmantle/ark.xml	xml-sequence
+sfx/ark/COLLECTION_COMPLETION_PRE.ogg	ark	speech	1.361655	1	44100	60049	review-audio			
+sfx/ark/COMPLETE_1.ogg	ark	speech	2.161655	1	44100	95329	matched	The ark is now complete.	dysmantle/ark.xml	xml-sequence
+sfx/ark/COMPLETE_2.ogg	ark	speech	2.521950	1	44100	111218	matched	Thank you to all our volunteers.	dysmantle/ark.xml	xml-sequence
+sfx/ark/COMPLETE_3.ogg	ark	speech	2.740091	1	44100	120838	matched	The Afterparty will be held at Level 2.	dysmantle/ark.xml	xml-sequence
+sfx/ark/COMPLETE_4.ogg	ark	speech	4.777823	1	44100	210702	matched	There will be cocktail snacks and beverages, and a live band playing my favorite song.	dysmantle/ark.xml	xml-sequence
+sfx/ark/COMPLETE_5.ogg	ark	speech	1.592630	1	44100	70235	matched	I made it myself.	dysmantle/ark.xml	xml-sequence
+sfx/ark/COMPLETE_NOT_YET_1.ogg	ark	speech	4.533492	1	44100	199927	matched	The Ark is almost complete. Please carry on the good work.	dysmantle/ark.xml	xml-sequence
+sfx/ark/COMPLETE_NOT_YET_2.ogg	ark	speech	4.121338	1	44100	181751	matched	I want to remind all our Volunteers that there will be an afterparty.	dysmantle/ark.xml	xml-sequence
+sfx/ark/COMPLETE_NOT_YET_3.ogg	ark	speech	2.964535	1	44100	130736	matched	It will be held at Level 2 when the Ark is complete.	dysmantle/ark.xml	xml-sequence
+sfx/ark/COMPLETE_NOT_YET_4.ogg	ark	speech	2.241746	1	44100	98861	matched	It will be quite something.	dysmantle/ark.xml	xml-sequence
+sfx/ark/DAY_POST.ogg	ark	speech	1.313039	1	44100	57905	review-audio			
+sfx/ark/DAY_PRE.ogg	ark	speech	1.073923	1	44100	47360	review-audio			
+sfx/ark/INTRO_1.ogg	ark	speech	5.715170	1	44100	252039	matched	As I have foreseen, the world is about to end in [RED]-999[WHITE] days.	dysmantle/ark.xml	xml-sequence
+sfx/ark/INTRO_2.ogg	ark	speech	2.211746	1	44100	97538	matched	The Flood is coming.	dysmantle/ark.xml	xml-sequence
+sfx/ark/INTRO_3.ogg	ark	speech	4.865873	1	44100	214585	matched	But thanks to our hardworking Volunteers, we are preserving the world as we know it.	dysmantle/ark.xml	xml-sequence
+sfx/ark/INTRO_4.ogg	ark	speech	4.511950	1	44100	198977	matched	Sample by sample, we are filling the archives with remnants of our time.	dysmantle/ark.xml	xml-sequence
+sfx/ark/INTRO_5.ogg	ark	speech	2.884127	1	44100	127190	matched	The task is colossal, but we will achieve it.	dysmantle/ark.xml	xml-sequence
+sfx/ark/LIGHTS_ON_1.ogg	ark	speech	1.526259	1	44100	67308	matched	Let there be light.	dysmantle/ark.xml	xml-sequence
+sfx/ark/MOVE_FORWARD.ogg	ark	speech	2.806757	1	44100	123778	matched	Please move forward to the next collection.	scripts/interactions/ark-collection-check.nut	script-context
+sfx/ark/MOVE_FORWARD_FINAL.ogg	ark	speech	3.088549	1	44100	136205	matched	Please move forward to the final area.	scripts/interactions/ark-collection-check.nut	script-context
+sfx/ark/NUMBER-0.ogg	ark	speech	0.936122	1	44100	41283	inferred	0	Asset name	inferred-number
+sfx/ark/NUMBER-1.ogg	ark	speech	0.858118	1	44100	37843	inferred	1	Asset name	inferred-number
+sfx/ark/NUMBER-10.ogg	ark	speech	0.805034	1	44100	35502	inferred	10	Asset name	inferred-number
+sfx/ark/NUMBER-100.ogg	ark	speech	0.967007	1	44100	42645	inferred	100	Asset name	inferred-number
+sfx/ark/NUMBER-11.ogg	ark	speech	0.844082	1	44100	37224	inferred	11	Asset name	inferred-number
+sfx/ark/NUMBER-12.ogg	ark	speech	0.917823	1	44100	40476	inferred	12	Asset name	inferred-number
+sfx/ark/NUMBER-13.ogg	ark	speech	1.094036	1	44100	48247	inferred	13	Asset name	inferred-number
+sfx/ark/NUMBER-14.ogg	ark	speech	1.098118	1	44100	48427	inferred	14	Asset name	inferred-number
+sfx/ark/NUMBER-15.ogg	ark	speech	1.171882	1	44100	51680	inferred	15	Asset name	inferred-number
+sfx/ark/NUMBER-16.ogg	ark	speech	1.114490	1	44100	49149	inferred	16	Asset name	inferred-number
+sfx/ark/NUMBER-17.ogg	ark	speech	1.225125	1	44100	54028	inferred	17	Asset name	inferred-number
+sfx/ark/NUMBER-18.ogg	ark	speech	1.008005	1	44100	44453	inferred	18	Asset name	inferred-number
+sfx/ark/NUMBER-19.ogg	ark	speech	1.188254	1	44100	52402	inferred	19	Asset name	inferred-number
+sfx/ark/NUMBER-2.ogg	ark	speech	0.787370	1	44100	34723	inferred	2	Asset name	inferred-number
+sfx/ark/NUMBER-20.ogg	ark	speech	0.840454	1	44100	37064	inferred	20	Asset name	inferred-number
+sfx/ark/NUMBER-3.ogg	ark	speech	0.946621	1	44100	41746	inferred	3	Asset name	inferred-number
+sfx/ark/NUMBER-30.ogg	ark	speech	0.889093	1	44100	39209	inferred	30	Asset name	inferred-number
+sfx/ark/NUMBER-4.ogg	ark	speech	0.982041	1	44100	43308	inferred	4	Asset name	inferred-number
+sfx/ark/NUMBER-40.ogg	ark	speech	0.844875	1	44100	37259	inferred	40	Asset name	inferred-number
+sfx/ark/NUMBER-5.ogg	ark	speech	1.043968	1	44100	46039	inferred	5	Asset name	inferred-number
+sfx/ark/NUMBER-50.ogg	ark	speech	0.901451	1	44100	39754	inferred	50	Asset name	inferred-number
+sfx/ark/NUMBER-6.ogg	ark	speech	1.008549	1	44100	44477	inferred	6	Asset name	inferred-number
+sfx/ark/NUMBER-60.ogg	ark	speech	0.880249	1	44100	38819	inferred	60	Asset name	inferred-number
+sfx/ark/NUMBER-7.ogg	ark	speech	0.893537	1	44100	39405	inferred	7	Asset name	inferred-number
+sfx/ark/NUMBER-70.ogg	ark	speech	0.933379	1	44100	41162	inferred	70	Asset name	inferred-number
+sfx/ark/NUMBER-8.ogg	ark	speech	0.893537	1	44100	39405	inferred	8	Asset name	inferred-number
+sfx/ark/NUMBER-80.ogg	ark	speech	0.847075	1	44100	37356	inferred	80	Asset name	inferred-number
+sfx/ark/NUMBER-9.ogg	ark	speech	0.999705	1	44100	44087	inferred	9	Asset name	inferred-number
+sfx/ark/NUMBER-90.ogg	ark	speech	0.873628	1	44100	38527	inferred	90	Asset name	inferred-number
+sfx/ark/NUMBER-MINUS.ogg	ark	speech	0.944240	1	44100	41641	inferred	minus	Asset name	inferred-number
+sfx/ark/PERCENT_COMPLETE.ogg	ark	speech	1.211701	1	44100	53436	review-audio			
+sfx/ark/SAMPLES_DEPOSITED_POST.ogg	ark	speech	1.515624	1	44100	66839	review-audio			
+sfx/ark/WELCOME_1.ogg	ark	speech	1.989456	1	44100	87735	matched	Welcome to the Ark.	dysmantle/ark.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_BASECAMP_1.ogg	audio-logs-archaeological	speech	1.900000	1	44100	83790	matched	Well, the [GREEN]Gas Masks[WHITE] are gone.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_BASECAMP_2.ogg	audio-logs-archaeological	speech	4.200000	1	44100	185220	matched	Apparently [ORANGE]The Beachhead Station[WHITE] took them during their last resupply mission.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_BASECAMP_3.ogg	audio-logs-archaeological	speech	5.400000	1	44100	238140	matched	They also reported some 'strange phenomenon' deeper in the jungle. Intriguing.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_BASECAMP_4.ogg	audio-logs-archaeological	speech	6.000000	1	44100	264600	matched	We better head that way. We'll just take one detour to see the new artefact discovered at [ORANGE]The Site B[WHITE].	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_BEACHHEAD_MESSAGE_1.ogg	audio-logs-archaeological	speech	5.500000	1	44100	242550	matched	The Beachhead outpost looks like it has been hastily abandoned. Where could they have gone?	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_BEACHHEAD_MESSAGE_2.ogg	audio-logs-archaeological	speech	5.400000	1	44100	238140	matched	Most of the items have just been left at their places. No sign of the [GREEN]Gas Masks[WHITE] though.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_BEACHHEAD_MESSAGE_3.ogg	audio-logs-archaeological	speech	7.300000	1	44100	321930	matched	Supplemental. I found William's journal. This is deeply disturbing. Why would they do this?	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_BEACHHEAD_MESSAGE_4.ogg	audio-logs-archaeological	speech	1.100000	1	44100	48510	matched	We should follow them.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_BEACHHEAD_MESSAGE_5.ogg	audio-logs-archaeological	speech	5.400000	1	44100	238140	matched	Going north and following the river should take us past the [ORANGE]Temple Ground[WHITE] and to their new camp.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_DIG_SITE_B_1.ogg	audio-logs-archaeological	speech	5.500000	1	44100	242550	matched	The architecture and items found at site B definitely match the ones found at the Canyon.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_DIG_SITE_B_2.ogg	audio-logs-archaeological	speech	8.200000	1	44100	361620	matched	One of the artefacts found is a pouch full of small glowing beads. These are exactly like the one my mother has in her necklace.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_DIG_SITE_B_3.ogg	audio-logs-archaeological	speech	2.300000	1	44100	101430	matched	So... I guess she was right.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_DIG_SITE_B_4.ogg	audio-logs-archaeological	speech	4.200000	1	44100	185220	matched	A team of selected people will follow me deeper into the overgrown jungle.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_DIG_SITE_B_5.ogg	audio-logs-archaeological	speech	5.200000	1	44100	229320	matched	Not sure if we should be worried, but we have lost all contact with the [ORANGE]Beachhead Station[WHITE].	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_RESTING_PLACE_MESSAGE_1.ogg	audio-logs-archaeological	speech	2.400000	1	44100	105840	matched	I am alone, and badly wounded.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_RESTING_PLACE_MESSAGE_2.ogg	audio-logs-archaeological	speech	3.000000	1	44100	132300	matched	I'm hoping Crown received my message and help is on the way.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_RESTING_PLACE_MESSAGE_3.ogg	audio-logs-archaeological	speech	3.800000	1	44100	167580	matched	I fear all my colleagues are dead. We shouldn't have come here.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_RESTING_PLACE_MESSAGE_4.ogg	audio-logs-archaeological	speech	7.300000	1	44100	321930	matched	Supplemental. Still alone and waiting. If anyone finds this recording, please listen carefully.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_RESTING_PLACE_MESSAGE_5.ogg	audio-logs-archaeological	speech	4.500000	1	44100	198450	matched	I understand it all now. We set it free. It's what we did at the pyramid.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_RESTING_PLACE_MESSAGE_6.ogg	audio-logs-archaeological	speech	2.100000	1	44100	92610	matched	Will it happen to me too when I die?	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_TEMPLE_PASS_MESSAGE_1.ogg	audio-logs-archaeological	speech	2.000000	1	44100	88200	matched	We have arrived at the [ORANGE]Temple Pass[WHITE].	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_TEMPLE_PASS_MESSAGE_2.ogg	audio-logs-archaeological	speech	6.000000	1	44100	264600	matched	The architecture is very intriguing. It looks like there's even some rudimentary technology inside!	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_TEMPLE_PASS_MESSAGE_3.ogg	audio-logs-archaeological	speech	5.400000	1	44100	238140	matched	However, there's no clear way to pass through, but we're adamant we'll find a solution soon enough.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_TEMPLE_PASS_MESSAGE_4.ogg	audio-logs-archaeological	speech	5.300000	1	44100	233730	matched	Supplemental. We noticed that there has been some trouble with our timekeeping.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_TEMPLE_PASS_MESSAGE_5.ogg	audio-logs-archaeological	speech	7.200000	1	44100	317520	matched	It is almost like the flow of time is being affected by some anomaly. Maybe it's just exhaustion on our part.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_VOLCANO_PATH_ENTRANCE_MESSAGE_1.ogg	audio-logs-archaeological	speech	5.800000	1	44100	255780	matched	Campsite looks empty and neglected. No [GREEN]Gas Masks[WHITE]. Really frustrating.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_VOLCANO_PATH_ENTRANCE_MESSAGE_2.ogg	audio-logs-archaeological	speech	6.900000	1	44100	304290	matched	It Looks like the station crew have made camp and then continued through the [ORANGE]Rocky Mountain Path[WHITE]. We'll follow them.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_VOLCANO_PATH_ENTRANCE_MESSAGE_3.ogg	audio-logs-archaeological	speech	6.100000	1	44100	269010	matched	I should also mention I've felt some unusual mental discomfort during our trek through the wilderness.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/GOAL_VOLCANO_PATH_ENTRANCE_MESSAGE_4.ogg	audio-logs-archaeological	speech	1.700000	1	44100	74970	matched	Am I starting to go crazy?	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/INTRODUCTIONS_1.ogg	audio-logs-archaeological	speech	5.800000	1	44100	255780	matched	Testing. Testing. This is Judith Abigail Susan James, the [EMOJI=crown] Crown Archaeological Expedition.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/INTRODUCTIONS_2.ogg	audio-logs-archaeological	speech	2.600000	1	44100	114660	matched	We're starting out our investigation at the canyon.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/INTRODUCTIONS_3.ogg	audio-logs-archaeological	speech	6.300000	1	44100	277830	matched	The main artefact is large, pyramid shaped, and appears to have some sort of an entrance at the top.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/INTRODUCTIONS_4.ogg	audio-logs-archaeological	speech	4.900000	1	44100	216090	matched	We'll start closer examination tomorrow after a good night's sleep. Very exciting.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/MYTH_TABLETS_1.ogg	audio-logs-archaeological	speech	7.200000	1	44100	317520	matched	These stone tablets seem to tell some ancient legend, but it's as if the markings have been somehow scratched off.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/MYTH_TABLETS_2.ogg	audio-logs-archaeological	speech	3.500000	1	44100	154350	matched	Our electronics equipment keeps malfunctioning near this site.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/MYTH_TABLETS_3.ogg	audio-logs-archaeological	speech	6.900000	1	44100	304290	matched	Oh, and, there's an eerie glow around the stone ring at night. No apparent source for the light, yet it glows.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/MYTH_TABLETS_4.ogg	audio-logs-archaeological	speech	5.000000	1	44100	220500	matched	We need to come back to this later, I'm sure there's a way to restore these and read the legends.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/PYRAMID_CYANIDE_GAS_1.ogg	audio-logs-archaeological	speech	7.500000	1	44100	330750	matched	Notes on the pyramid. Last night, I swear we heard a cry for help inside the pyramid. Very creepy.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/PYRAMID_CYANIDE_GAS_2.ogg	audio-logs-archaeological	speech	7.200000	1	44100	317520	matched	The team got so anxious that we decided to play it safe and fill the structure with cyanide gas before attempting entry.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/PYRAMID_CYANIDE_GAS_3.ogg	audio-logs-archaeological	speech	4.400000	1	44100	194040	matched	The voices seem to have stopped now, so it was probably just some wildlife.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/PYRAMID_CYANIDE_GAS_4.ogg	audio-logs-archaeological	speech	6.100000	1	44100	269010	matched	Supplemental. We've waited for two days but the gas is not evaporating for some reason.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/PYRAMID_CYANIDE_GAS_5.ogg	audio-logs-archaeological	speech	3.900000	1	44100	171990	matched	It's weird, but it's not the weirdest thing we've encountered on the island.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/PYRAMID_CYANIDE_GAS_6.ogg	audio-logs-archaeological	speech	3.700000	1	44100	163170	matched	We'll need to get the [GREEN]Gas Masks[WHITE] from our [ORANGE]Jungle Camp[WHITE] if we are to enter.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/SIGNATURE.ogg	audio-logs-archaeological	speech	4.500000	1	44100	198450	matched	This is Judith Abigail Susan James, the [EMOJI=crown] Crown Archaeological Expedition.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/SIGNATURE_SHORT.ogg	audio-logs-archaeological	speech	1.316077	1	44100	58039	matched	Abby signing out.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/SIGNATURE_SHORT_1.ogg	audio-logs-archaeological	speech	1.900000	1	44100	83790	matched	Abby, signing out.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/SIGNATURE_SHORT_2.ogg	audio-logs-archaeological	speech	1.600000	1	44100	70560	matched	Abby signing out.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/SIGNATURE_SHORT_3.ogg	audio-logs-archaeological	speech	1.000000	1	44100	44100	matched	This is Abby.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/SIGNATURE_SHORT_4.ogg	audio-logs-archaeological	speech	1.300000	1	44100	57330	matched	This is Abby.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/SIGNATURE_SHORT_5.ogg	audio-logs-archaeological	speech	1.300000	1	44100	57330	matched	Abby, out.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/SIGNATURE_SHORT_6.ogg	audio-logs-archaeological	speech	2.100000	1	44100	92610	matched	Abby out.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/SIGNATURE_SHORT_7.ogg	audio-logs-archaeological	speech	0.700000	1	44100	30870	matched	Abby.	dysmantle/audio-logs-archaeological.xml	xml-sequence
+sfx/audio-logs-archaeological/silent_5s.ogg	audio-logs-archaeological	effect-or-silence	5.000000	1	44100	220500	review-audio			
+sfx/audio-logs-archaeological/silent_6s.ogg	audio-logs-archaeological	effect-or-silence	6.000000	1	44100	264600	review-audio			
+sfx/audio-logs-crown/CROWN_HONESTY_1.ogg	audio-logs-crown	speech	2.568912	1	44100	113289	matched	Personal audio log. About honesty.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_HONESTY_2.ogg	audio-logs-crown	speech	5.630839	1	44100	248320	matched	I know I haven't been completely honest. I know I may have lied here and there.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_HONESTY_3.ogg	audio-logs-crown	speech	1.128776	1	44100	49779	matched	It bothers me.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_HONESTY_4.ogg	audio-logs-crown	speech	4.930227	1	44100	217423	matched	But certain things need to happen in a certain order. I can't risk it.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_HONESTY_5.ogg	audio-logs-crown	speech	3.983107	1	44100	175655	matched	We all do what we must just to survive... Just to exist.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_K23_1.ogg	audio-logs-crown	speech	2.880295	1	44100	127021	matched	Personal audio log. About reminders.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_K23_2.ogg	audio-logs-crown	speech	3.814444	1	44100	168217	matched	During my refuge I will lose grip of reality.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_K23_3.ogg	audio-logs-crown	speech	3.710635	1	44100	163639	matched	I need to find a way to remind myself of what's important.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_K23_4.ogg	audio-logs-crown	speech	4.592902	1	44100	202547	matched	Something I can't destroy even when my mind goes to dark places.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_K23_5.ogg	audio-logs-crown	speech	4.099864	1	44100	180804	matched	Something I can't reach until I have regained myself.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_K23_6.ogg	audio-logs-crown	speech	3.814422	1	44100	168216	matched	The latest iteration of the voice synth is good enough.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_K23_7.ogg	audio-logs-crown	speech	3.087868	1	44100	136175	matched	The automated broadcasts will start immediately.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_MANA_1.ogg	audio-logs-crown	speech	2.335351	1	44100	102989	matched	Personal audio log. About Mana.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_MANA_2.ogg	audio-logs-crown	speech	5.488118	1	44100	242026	matched	Mana is extremely valuable. We must not lose this knowledge.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_MANA_3.ogg	audio-logs-crown	speech	2.348345	1	44100	103562	matched	I can't wait to share this with the rest of the world.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_MANA_4.ogg	audio-logs-crown	speech	2.724603	1	44100	120155	matched	But we need to overcome the Pestilence first.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_MANA_5.ogg	audio-logs-crown	speech	6.954218	1	44100	306681	matched	How can I fix this? Or can I even fix this? Are we doomed each time?	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_MANA_6.ogg	audio-logs-crown	speech	1.362290	1	44100	60077	matched	I've got to keep trying.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_MANA_7.ogg	audio-logs-crown	speech	4.592902	1	44100	202547	matched	This is frustrating. Makes me want to break things.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_MANA_8.ogg	audio-logs-crown	speech	1.479070	1	44100	65227	matched	But I've got to keep trying.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_MANSION_1.ogg	audio-logs-crown	speech	4.047959	1	44100	178515	matched	Personal audio log. About the timeline of all of this.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_MANSION_2.ogg	audio-logs-crown	speech	2.698639	1	44100	119010	matched	I've roughly pieced it together.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_MANSION_3.ogg	audio-logs-crown	speech	6.539025	1	44100	288371	matched	The crash. The Ivory Man and the pestilence. The pyramid. Abby.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_MANSION_4.ogg	audio-logs-crown	speech	5.630839	1	44100	248320	matched	After that everything is clear. My reign. The shelter and the escape.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_MANSION_5.ogg	audio-logs-crown	speech	2.802449	1	44100	123588	matched	But lots of questions still remain.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_MANSION_6.ogg	audio-logs-crown	speech	3.373311	1	44100	148763	matched	How much do I dare stray from my path?	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_MANSION_7.ogg	audio-logs-crown	speech	3.321406	1	44100	146474	matched	Or do I even have a say in this?	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_OFFICE_1.ogg	audio-logs-crown	speech	2.594853	1	44100	114433	matched	Personal audio log. About death.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_OFFICE_2.ogg	audio-logs-crown	speech	2.906236	1	44100	128165	matched	I've had plenty of time to contemplate death.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_OFFICE_3.ogg	audio-logs-crown	speech	5.968163	1	44100	263196	matched	I don't understand why I am the way I am, but I'm starting to learn the rules.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_OFFICE_4.ogg	audio-logs-crown	speech	6.487120	1	44100	286082	matched	I don't know if I can truly die, but I do bleed like everyone else.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_OFFICE_5.ogg	audio-logs-crown	speech	6.175760	1	44100	272351	matched	When I do die, it's only dark for just a moment, and then I feel the Flame.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_OFFICE_6.ogg	audio-logs-crown	speech	3.736576	1	44100	164783	matched	I don't need to eat or sleep, yet I enjoy both.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-crown/CROWN_OFFICE_7.ogg	audio-logs-crown	speech	5.656803	1	44100	249465	matched	I always carry the pills with me though. Not repeating that mistake ever again.	dysmantle/audio-logs-crown.xml	xml-sequence
+sfx/audio-logs-dlc3/DLC3_AD1_1.ogg	audio-logs-dlc3	speech	5.091950	1	44100	224555	matched	...6, Crown Tech introduces a new Operating System for the Digital Age: IRIS.	dysmantle/audio-logs-dlc3.xml	xml-sequence
+sfx/audio-logs-dlc3/DLC3_AD1_2.ogg	audio-logs-dlc3	speech	8.151247	1	44100	359470	matched	...watches over you... Crown Tech. Our values: Preserve the Environment. Preserve the Animals. Preserve the future.	dysmantle/audio-logs-dlc3.xml	xml-sequence
+sfx/audio-logs-dlc3/DLC3_AD2_1.ogg	audio-logs-dlc3	speech	0.881950	1	44100	38894	matched	...and your pet.	dysmantle/audio-logs-dlc3.xml	xml-sequence
+sfx/audio-logs-dlc3/DLC3_AD2_2.ogg	audio-logs-dlc3	speech	2.549410	1	44100	112429	matched	It's the first self-thinking Operating System.	dysmantle/audio-logs-dlc3.xml	xml-sequence
+sfx/audio-logs-dlc3/DLC3_AD2_3.ogg	audio-logs-dlc3	speech	4.168662	1	44100	183838	matched	Full 16-bits of processing capacity makes it seriously smart	dysmantle/audio-logs-dlc3.xml	xml-sequence
+sfx/audio-logs-dlc3/DLC3_AD3_1.ogg	audio-logs-dlc3	speech	4.079048	1	44100	179886	matched	The new Digital Intelligence algorithms are unmatched in the industry.	dysmantle/audio-logs-dlc3.xml	xml-sequence
+sfx/audio-logs-dlc3/DLC3_AD3_2.ogg	audio-logs-dlc3	speech	1.322948	1	44100	58342	matched	It will do your taxes.	dysmantle/audio-logs-dlc3.xml	xml-sequence
+sfx/audio-logs-dlc3/DLC3_AD3_3.ogg	audio-logs-dlc3	speech	1.860408	1	44100	82044	matched	It will console you when you're sad.	dysmantle/audio-logs-dlc3.xml	xml-sequence
+sfx/audio-logs-dlc3/DLC3_AD3_4.ogg	audio-logs-dlc3	speech	1.212698	1	44100	53480	matched	It will be your friend.	dysmantle/audio-logs-dlc3.xml	xml-sequence
+sfx/audio-logs-dlc3/DLC3_AD4_1.ogg	audio-logs-dlc3	speech	2.508073	1	44100	110606	matched	This is the last OS you will ever need.	dysmantle/audio-logs-dlc3.xml	xml-sequence
+sfx/audio-logs-dlc3/DLC3_AD4_2.ogg	audio-logs-dlc3	speech	4.685420	1	44100	206627	matched	...connects to our mainframe, and processes all your requests in a blink of an eye!	dysmantle/audio-logs-dlc3.xml	xml-sequence
+sfx/audio-logs-dlc3/DLC3_AD4_3.ogg	audio-logs-dlc3	speech	3.128209	1	44100	137954	matched	Crown Tech, a subsidiary of Crown Industries.	dysmantle/audio-logs-dlc3.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_ABYSS_1.ogg	audio-logs-doomsday	speech	6.000000	1	44100	264600	matched	While I'm happy to be out of Decima, I can't say Morta is much better.	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_ABYSS_2.ogg	audio-logs-doomsday	speech	5.400000	1	44100	238140	matched	There is no pretense of scientific endeavor for the betterment of mankind.	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_ABYSS_3.ogg	audio-logs-doomsday	speech	4.900000	1	44100	216090	matched	This place is just a factory churning out weapons of mass destruction.	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_ABYSS_4.ogg	audio-logs-doomsday	speech	3.400000	1	44100	149940	matched	I'm having a crisis of conscience, to say the least.	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_ABYSS_5.ogg	audio-logs-doomsday	speech	6.100000	1	44100	269010	matched	However, resigning at this point wouldn't end up well for me.	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_ABYSS_6.ogg	audio-logs-doomsday	speech	1.100000	1	44100	48510	matched	-Jonah South	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_EVIDENCE_1.ogg	audio-logs-doomsday	speech	5.000000	1	44100	220500	matched	For the past couple of months, I have been gathering evidence.	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_EVIDENCE_2.ogg	audio-logs-doomsday	speech	3.000000	1	44100	132300	matched	The Crown needs to see what has been happening behind their back.	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_EVIDENCE_3.ogg	audio-logs-doomsday	speech	5.200000	1	44100	229320	matched	Management is planning to blow up a missile in the upper atmosphere.	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_EVIDENCE_4.ogg	audio-logs-doomsday	speech	6.593968	1	44100	290794	matched	That explosion would completely saturate the whole globe with Mana particles.	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_EVIDENCE_5.ogg	audio-logs-doomsday	speech	3.000000	1	44100	132300	matched	Are the weapons here meant for a hostile takeover of the world?	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_EVIDENCE_6.ogg	audio-logs-doomsday	speech	2.600000	1	44100	114660	matched	I'm so tired.	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_INTRODUCTION_1.ogg	audio-logs-doomsday	speech	4.800000	1	44100	211680	matched	Not fond of recording myself, but a mandate is a mandate.	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_INTRODUCTION_2.ogg	audio-logs-doomsday	speech	4.200000	1	44100	185220	matched	I'm currently working as a project manager at the Nona Complex.	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_INTRODUCTION_3.ogg	audio-logs-doomsday	speech	4.900000	1	44100	216090	matched	At present I have two projects, both related to the utilization of Mana.	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_INTRODUCTION_4.ogg	audio-logs-doomsday	speech	6.000000	1	44100	264600	matched	The more promising one is the power transfer system that is in limited deployment.	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_INTRODUCTION_5.ogg	audio-logs-doomsday	speech	4.300000	1	44100	189630	matched	As for the so-called 'Beam Gun', it seems like a waste of time to me.	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_INTRODUCTION_6.ogg	audio-logs-doomsday	speech	2.000000	1	44100	88200	matched	-Project Manager Jonah South	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_PROMOTION_1.ogg	audio-logs-doomsday	speech	3.900000	1	44100	171990	matched	I have received a promotion due to the successful projects in Nona!	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_PROMOTION_2.ogg	audio-logs-doomsday	speech	4.100000	1	44100	180810	matched	I'm now based in the Decima section, dealing with biological research.	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_PROMOTION_3.ogg	audio-logs-doomsday	speech	4.300000	1	44100	189630	matched	I still have catching up to do but have read some promising reports.	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_PROMOTION_4.ogg	audio-logs-doomsday	speech	5.600000	1	44100	246960	matched	An aerosol fertilizer that promises huge gains in crop size seems great!	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_PROMOTION_5.ogg	audio-logs-doomsday	speech	5.100000	1	44100	224910	matched	Only things bugging me are some weird black holes in the budget.	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_PROMOTION_6.ogg	audio-logs-doomsday	speech	2.600000	1	44100	114660	matched	-Senior Project Manager Jonah South	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_SUCCESS_1.ogg	audio-logs-doomsday	speech	2.600000	1	44100	114660	matched	The team managed to make the Beam Gun work!	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_SUCCESS_2.ogg	audio-logs-doomsday	speech	3.500000	1	44100	154350	matched	We found a use case in the set up of the Power Transfer System.	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_SUCCESS_3.ogg	audio-logs-doomsday	speech	3.200000	1	44100	141120	matched	The ignition phase used to be a pain, but not anymore.	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_SUCCESS_4.ogg	audio-logs-doomsday	speech	3.500000	1	44100	154350	matched	I just wish that they'd called it something other than a 'gun'.	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_SUCCESS_5.ogg	audio-logs-doomsday	speech	4.000000	1	44100	176400	matched	Makes it sound too much like a lethal weapon rather than a fancy tool.	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_SUCCESS_6.ogg	audio-logs-doomsday	speech	2.300000	1	44100	101430	matched	-Project Manager Jonah South	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_THE_VEIL_1.ogg	audio-logs-doomsday	speech	6.300000	1	44100	277830	matched	I came face to face with the budgetary black hole. Honestly, I wish I didn't.	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_THE_VEIL_2.ogg	audio-logs-doomsday	speech	5.500000	1	44100	242550	matched	Decima contains a secret prison holding what seems to be reanimated humans in it.	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_THE_VEIL_3.ogg	audio-logs-doomsday	speech	4.100000	1	44100	180810	matched	Management tells me that it's a humanitarian effort in search of a cure.	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_THE_VEIL_4.ogg	audio-logs-doomsday	speech	4.100000	1	44100	180810	matched	I can't shake the feeling that something here is very wrong.	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-doomsday/DLC2_THE_VEIL_5.ogg	audio-logs-doomsday	speech	1.100000	1	44100	48510	matched	-Jonah South	dysmantle/audio-logs-doomsday.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_DIVIDE_1.ogg	audio-logs-underworld	speech	2.400000	1	44100	105840	matched	More of our foodstuffs have gone missing.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_DIVIDE_2.ogg	audio-logs-underworld	speech	3.200000	1	44100	141120	matched	The people on the other side of the town are becoming desperate.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_DIVIDE_3.ogg	audio-logs-underworld	speech	6.400000	1	44100	282240	matched	Fighting each other is futile. It just wastes our resources.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_DIVIDE_4.ogg	audio-logs-underworld	speech	4.600000	1	44100	202860	matched	We should be working together on getting out of this wretched place.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_DIVIDE_5.ogg	audio-logs-underworld	speech	0.800000	1	44100	35280	matched	Don.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_DOC_1.ogg	audio-logs-underworld	speech	4.600000	1	44100	202860	matched	I'm starting to think Doc ain't who he claims to be.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_DOC_2.ogg	audio-logs-underworld	speech	4.600000	1	44100	202860	matched	He knows far more about our situation than he's let us on.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_DOC_3.ogg	audio-logs-underworld	speech	5.400000	1	44100	238140	matched	The man exhibits an intuitive knowledge of exploitation of mana.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_DOC_4.ogg	audio-logs-underworld	speech	4.400000	1	44100	194040	matched	There might even be a connection between him and the event that brought us here.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_DOC_5.ogg	audio-logs-underworld	speech	5.900000	1	44100	260190	matched	Doc is playing his own game and the goal ain't getting out of this place.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_DOC_6.ogg	audio-logs-underworld	speech	1.700000	1	44100	74970	matched	Audio recording over.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_EXPLORERS_1.ogg	audio-logs-underworld	speech	3.200000	1	44100	141120	matched	The Doc says that this must be the way out.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_EXPLORERS_2.ogg	audio-logs-underworld	speech	3.400000	1	44100	149940	matched	I hope he is right, for all of our sakes.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_EXPLORERS_3.ogg	audio-logs-underworld	speech	4.500000	1	44100	198450	matched	They surmise that the passage needs to be opened from both sides.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_EXPLORERS_4.ogg	audio-logs-underworld	speech	4.600000	1	44100	202860	matched	Getting out could take months or even years...	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_EXPLORERS_5.ogg	audio-logs-underworld	speech	3.100000	1	44100	136710	matched	Luckily our people are very resourceful.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_EXPLORERS_6.ogg	audio-logs-underworld	speech	3.700000	1	44100	163170	matched	The tools they have crafted have been very useful so far.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_EXPLORERS_7.ogg	audio-logs-underworld	speech	3.700000	1	44100	163170	matched	Don Cook, Documenting for Radio Royale.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_FATE_1.ogg	audio-logs-underworld	speech	4.400000	1	44100	194040	matched	People are starting to succumb to the effects of the mana.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_FATE_2.ogg	audio-logs-underworld	speech	3.900000	1	44100	171990	matched	Usage of the energy link gadgets has turned them against us.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_FATE_3.ogg	audio-logs-underworld	speech	2.100000	1	44100	92610	matched	We should have known better.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_FATE_4.ogg	audio-logs-underworld	speech	3.700000	1	44100	163170	matched	They kept us strong and alive for so long.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_FATE_5.ogg	audio-logs-underworld	speech	4.100000	1	44100	180810	matched	But like with everything, there is a cost attached.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_FATE_6.ogg	audio-logs-underworld	speech	0.700000	1	44100	30870	matched	Don.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_IVORY_1.ogg	audio-logs-underworld	speech	4.700000	1	44100	207270	matched	I have tried to piece together a theory on what the heck happened.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_IVORY_2.ogg	audio-logs-underworld	speech	5.900000	1	44100	260190	matched	That darn Ivory Mountain firm is the guilty party, that's for sure.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_IVORY_3.ogg	audio-logs-underworld	speech	3.800000	1	44100	167580	matched	I don't think that even the Crown knew of what they were scheming.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_IVORY_4.ogg	audio-logs-underworld	speech	5.000000	1	44100	220500	matched	The man behind the operation could even be trapped here with us.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_IVORY_5.ogg	audio-logs-underworld	speech	4.200000	1	44100	185220	matched	Some folks sure would like to lay their hands on him.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_IVORY_6.ogg	audio-logs-underworld	speech	5.400000	1	44100	238140	matched	Audio recording over. Don Cook for Radio Royale.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_RELAYS_1.ogg	audio-logs-underworld	speech	6.100000	1	44100	269010	matched	Apparently the blue radiation on the hill transports people to this station.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_RELAYS_2.ogg	audio-logs-underworld	speech	5.800000	1	44100	255780	matched	As to why here exactly, well that is still shrouded in mystery.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_RELAYS_3.ogg	audio-logs-underworld	speech	3.600000	1	44100	158760	matched	Recent discoveries have given us some ideas though.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_RELAYS_4.ogg	audio-logs-underworld	speech	5.500000	1	44100	242550	matched	Doc and our few engineers are slowly trying to crack the case.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_RELAYS_5.ogg	audio-logs-underworld	speech	4.600000	1	44100	202860	matched	We still have no clue what happened to the poor fellas who did not arrive here.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_RELAYS_6.ogg	audio-logs-underworld	speech	3.400000	1	44100	149940	matched	Don Cook, for Radio Royale.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_RUMORS_1.ogg	audio-logs-underworld	speech	4.400000	1	44100	194040	matched	There's a rumor that some people plan to make tracks and skip town.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_RUMORS_2.ogg	audio-logs-underworld	speech	4.800000	1	44100	211680	matched	The place is getting dangerous, so I think I should vamoose with them.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_RUMORS_3.ogg	audio-logs-underworld	speech	4.300000	1	44100	189630	matched	The escapees must have found another one of those energy link gadgets.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_RUMORS_4.ogg	audio-logs-underworld	speech	5.100000	1	44100	224910	matched	One should be kept close at all times if you plan to survive out there.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_RUMORS_5.ogg	audio-logs-underworld	speech	0.800000	1	44100	35280	matched	Don.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_SPIRITS_1.ogg	audio-logs-underworld	speech	4.100000	1	44100	180810	matched	No sign of the original inhabitants. Lucky me.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_SPIRITS_2.ogg	audio-logs-underworld	speech	3.600000	1	44100	158760	matched	I'm starting to think that this joint might actually be haunted!	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_SPIRITS_3.ogg	audio-logs-underworld	speech	3.400000	1	44100	149940	matched	We got pounced on by... uh... spirits?	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_SPIRITS_4.ogg	audio-logs-underworld	speech	2.100000	1	44100	92610	matched	Never seen anything like them before.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_SPIRITS_5.ogg	audio-logs-underworld	speech	4.200000	1	44100	185220	matched	I was pursued by one for so long I got separated from the main gang.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_SPIRITS_6.ogg	audio-logs-underworld	speech	5.700000	1	44100	251370	matched	I'm not so sure I can get back to safety with those... things out there.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/audio-logs-underworld/UNDERWORLD_SPIRITS_7.ogg	audio-logs-underworld	speech	0.600000	1	44100	26460	matched	Don.	dysmantle/audio-logs-underworld.xml	xml-sequence
+sfx/intro/INTRO_0.ogg	intro	speech	4.670748	1	44100	205980	matched	We all do what we must just to survive... Just to exist...	cutscenes/intro/INTRO.xml	cutscene
+sfx/intro/INTRO_1.ogg	intro	speech	4.254694	1	44100	187632	matched	When our society started to collapse, I was prepared.	cutscenes/intro/INTRO.xml	cutscene
+sfx/intro/INTRO_2.ogg	intro	speech	3.736576	1	44100	164783	matched	My underground shelter was filled with food and supplies.	cutscenes/intro/INTRO.xml	cutscene
+sfx/intro/INTRO_3.ogg	intro	speech	3.481542	1	44100	153536	matched	But that was years ago. Nothing's left now.	cutscenes/intro/INTRO.xml	cutscene
+sfx/intro/INTRO_4.ogg	intro	speech	4.515034	1	44100	199113	matched	I've no idea what awaits me at the surface, but I can't stay here.	cutscenes/intro/INTRO.xml	cutscene
+sfx/intro/INTRO_5.ogg	intro	speech	5.157279	1	44100	227436	matched	All I know is that there's supposed to be an evacuation site to the |#22ff22|east|#ffffff|.	cutscenes/intro/INTRO.xml	cutscene
+sfx/intro/INTRO_6.ogg	intro	speech	3.567914	1	44100	157345	matched	I need to get there. I need to |#ff2222|escape|#ffffff| this wretched island.	cutscenes/intro/INTRO.xml	cutscene
+sfx/loudspeaker/CITY_1.ogg	loudspeaker	speech	6.905079	1	44100	304514	matched	Message to all survivors: Head for the [LOCATION=PARK_1] in the middle of the city. We are able to provide shelter for you there.	stages/island/chunk-035-017.stage	stage-key-value
+sfx/loudspeaker/DLC2_ARRIVE_1.ogg	loudspeaker	speech	8.645669	1	44100	381274	matched	Severe containment breach detected. Biohazard warning is in effect on the whole archipelago. Seek shelter inside the nearest [ORANGE]research complex[WHITE] to you.	stages/dlc2/chunk-007-012.stage	stage-key-value
+sfx/loudspeaker/DLC2_MANA_MISSILE_1.ogg	loudspeaker	speech	8.774422	1	44100	386952	matched	Alert! The Inter Continental Mana Missile launch procedure has been initiated. All base personnel are advised to head for their designated shelters.	stages/dlc2/index.xml	script-context
+sfx/loudspeaker/DLC2_THREAT_OVER.ogg	loudspeaker	speech	6.313741	1	44100	278436	matched	Biohazard threat level nominal. Quarantine lifted. Resume your normal activities and have a great day!	stages/dlc2/index.xml	script-context
+sfx/loudspeaker/DLC3_ARCTIC_1.ogg	loudspeaker	speech	9.262744	1	44100	408487	matched	[YELLOW]Workers of Arctic Workers Retreat[WHITE], your resilience in the face of adversity is commendable. Together, we ensure that even in the cold, pets find warmth and love.	stages/dlc3/chunk-009-002.stage	stage-key-value
+sfx/loudspeaker/DLC3_AUTUMN_1.ogg	loudspeaker	speech	6.136054	1	44100	270600	matched	[YELLOW]Inhabitants of Rustic Serenity Settlement[WHITE], your connection to nature is key in understanding the needs of pets.	stages/dlc3/chunk-017-003.stage	stage-key-value
+sfx/loudspeaker/DLC3_DESERT_1.ogg	loudspeaker	speech	5.351769	1	44100	236013	matched	Attention workers, ensure hay is distributed evenly for optimal comfort and productivity.	stages/dlc3/chunk-009-008.stage	stage-key-value
+sfx/loudspeaker/DLC3_DESERT_2.ogg	loudspeaker	speech	4.444331	1	44100	195995	matched	Eating hay while working increases your efficiency and nourishes your connection with pets.	stages/dlc3/chunk-008-007.stage	stage-key-value
+sfx/loudspeaker/DLC3_DESERT_3.ogg	loudspeaker	speech	7.070726	1	44100	311819	matched	Workers, remember to take short breaks to stretch and engage with the pets around you. A moment of play enhances creativity.	stages/dlc3/chunk-008-008.stage	stage-key-value
+sfx/loudspeaker/DLC3_JUNGLE_1.ogg	loudspeaker	speech	7.631088	1	44100	336531	matched	[YELLOW]Attention, students and educators.[WHITE] Explore the depths of wisdom as you discover new ways to advocate for pet rights through puzzle construction.	stages/dlc3/chunk-015-008.stage	stage-key-value
+sfx/loudspeaker/DLC3_JUNGLE_2.ogg	loudspeaker	speech	8.899524	1	44100	392469	matched	[RED]Knowledge is power[WHITE], and with power comes the responsibility to uplift the lives of pets. Wisdom's Grove Academy, you are at the forefront of this noble mission.	stages/dlc3/chunk-014-007.stage	stage-key-value
+sfx/myths/MYTH_01_1.ogg	myths	speech	5.503197	1	44100	242691	matched	It all started when the Great Blue Tear dropped from the Sky.	cutscenes/myths/MYTH_01.xml	cutscene
+sfx/myths/MYTH_01_2.ogg	myths	speech	5.850000	1	44100	257985	matched	With great thunder it hit Mother Earth, and ripped her open.	cutscenes/myths/MYTH_01.xml	cutscene
+sfx/myths/MYTH_01_3.ogg	myths	speech	6.700000	1	44100	295470	matched	This is how Mana came to us. The bittersweet gift from the Sky.	cutscenes/myths/MYTH_01.xml	cutscene
+sfx/myths/MYTH_02_1.ogg	myths	speech	7.600000	1	44100	335160	matched	The bringer of great knowledge, the One-Armed King, descended to us from the Skies.	cutscenes/myths/MYTH_02.xml	cutscene
+sfx/myths/MYTH_02_2.ogg	myths	speech	7.500000	1	44100	330750	matched	We welcomed the king to our tribe. We greeted him as one of our own.	cutscenes/myths/MYTH_02.xml	cutscene
+sfx/myths/MYTH_03_1.ogg	myths	speech	7.600000	1	44100	335160	matched	The One-Armed King taught us about Mana. We learned to make many great things.	cutscenes/myths/MYTH_03.xml	cutscene
+sfx/myths/MYTH_03_2.ogg	myths	speech	7.800000	1	44100	343980	matched	But only the king knew sorcery without Mana. Why would he not teach us this?	cutscenes/myths/MYTH_03.xml	cutscene
+sfx/myths/MYTH_04_1.ogg	myths	speech	4.300000	1	44100	189630	matched	For a thousand years, the tribe flourished.	cutscenes/myths/MYTH_04.xml	cutscene
+sfx/myths/MYTH_04_2.ogg	myths	speech	5.500000	1	44100	242550	matched	We built great cities, and we praised the One-Armed King.	cutscenes/myths/MYTH_04.xml	cutscene
+sfx/myths/MYTH_04_3.ogg	myths	speech	3.100000	1	44100	136710	matched	But we should not have done this.	cutscenes/myths/MYTH_04.xml	cutscene
+sfx/myths/MYTH_05_1.ogg	myths	speech	3.400000	1	44100	149940	matched	Then came the horrible Pestilence.	cutscenes/myths/MYTH_05.xml	cutscene
+sfx/myths/MYTH_05_2.ogg	myths	speech	5.000000	1	44100	220500	matched	It has taken many of us, but we are fighting it.	cutscenes/myths/MYTH_05.xml	cutscene
+sfx/myths/MYTH_05_3.ogg	myths	speech	3.800000	1	44100	167580	matched	But how come the One-Armed King was not affected?	cutscenes/myths/MYTH_05.xml	cutscene
+sfx/myths/MYTH_05_4.ogg	myths	speech	2.800000	1	44100	123480	matched	Did the king bring this upon us?	cutscenes/myths/MYTH_05.xml	cutscene
+sfx/myths/MYTH_06_1.ogg	myths	speech	4.400000	1	44100	194040	matched	The wise elders confronted the One-Armed King.	cutscenes/myths/MYTH_06.xml	cutscene
+sfx/myths/MYTH_06_2.ogg	myths	speech	6.704626	1	44100	295674	matched	'You brought this on us.', said the elders, 'You are the Pestilence.'	cutscenes/myths/MYTH_06.xml	cutscene
+sfx/myths/MYTH_06_3.ogg	myths	speech	7.100000	1	44100	313110	matched	The One-Armed King could not convince the wise elders with his lies and deceit.	cutscenes/myths/MYTH_06.xml	cutscene
+sfx/myths/MYTH_06_4.ogg	myths	speech	2.500000	1	44100	110250	matched	Death was sentenced.	cutscenes/myths/MYTH_06.xml	cutscene
+sfx/myths/MYTH_07_1.ogg	myths	speech	5.100000	1	44100	224910	matched	The brave warriors grabbed the One-Armed King while he was sleeping.	cutscenes/myths/MYTH_07.xml	cutscene
+sfx/myths/MYTH_07_2.ogg	myths	speech	6.600000	1	44100	291060	matched	The king was thrown into the Deepest Pit on the island. We all watched.	cutscenes/myths/MYTH_07.xml	cutscene
+sfx/myths/MYTH_07_3.ogg	myths	speech	3.500000	1	44100	154350	matched	Surely the Pestilence would end now?	cutscenes/myths/MYTH_07.xml	cutscene
+sfx/myths/MYTH_08_1.ogg	myths	speech	7.100000	1	44100	313110	matched	But when we returned to our village, the king was already waiting for us there.	cutscenes/myths/MYTH_08.xml	cutscene
+sfx/myths/MYTH_08_2.ogg	myths	speech	4.100000	1	44100	180810	matched	'I forgive you.', said the Immortal King.	cutscenes/myths/MYTH_08.xml	cutscene
+sfx/myths/MYTH_08_3.ogg	myths	speech	7.000000	1	44100	308700	matched	But we didn't believe his lies and deceit. He is a Snake.	cutscenes/myths/MYTH_08.xml	cutscene
+sfx/myths/MYTH_08_4.ogg	myths	speech	3.800000	1	44100	167580	matched	The wise elders now knew what was to be done.	cutscenes/myths/MYTH_08.xml	cutscene
+sfx/myths/MYTH_09_1.ogg	myths	speech	3.100000	1	44100	136710	matched	The great pyramid tomb was built.	cutscenes/myths/MYTH_09.xml	cutscene
+sfx/myths/MYTH_09_2.ogg	myths	speech	6.800000	1	44100	299880	matched	With heavy hearts we buried the Immortal King deep inside the tomb.	cutscenes/myths/MYTH_09.xml	cutscene
+sfx/myths/MYTH_09_3.ogg	myths	speech	4.400000	1	44100	194040	matched	Buried alive so he cannot die.	cutscenes/myths/MYTH_09.xml	cutscene
+sfx/myths/MYTH_09_4.ogg	myths	speech	8.600000	1	44100	379260	matched	On silent nights, we can still hear the screams of the Immortal King echoing from the tomb.	cutscenes/myths/MYTH_09.xml	cutscene
+sfx/myths/MYTH_09_5.ogg	myths	speech	3.200000	1	44100	141120	matched	There is no escape for the king.	cutscenes/myths/MYTH_09.xml	cutscene
+sfx/myths/MYTH_09_6.ogg	myths	speech	4.100000	1	44100	180810	matched	But there was still something more we needed to do.	cutscenes/myths/MYTH_09.xml	cutscene
+sfx/myths/MYTH_10_1.ogg	myths	speech	5.900000	1	44100	260190	matched	'We should not trust any of the king's descendants.', said the elders.	cutscenes/myths/MYTH_10.xml	cutscene
+sfx/myths/MYTH_10_2.ogg	myths	speech	7.400000	1	44100	326340	matched	All women and children descendants were banished off the island into the mercy of the sea.	cutscenes/myths/MYTH_10.xml	cutscene
+sfx/myths/MYTH_10_3.ogg	myths	speech	6.600000	1	44100	291060	matched	All male descendants of the king were buried alive in isolated tombs.	cutscenes/myths/MYTH_10.xml	cutscene
+sfx/myths/MYTH_10_4.ogg	myths	speech	6.200000	1	44100	273420	matched	Tears were shed, but we need to be sure we do not repeat our mistakes.	cutscenes/myths/MYTH_10.xml	cutscene
+sfx/myths/MYTH_10_5.ogg	myths	speech	3.400000	1	44100	149940	matched	We will overcome the Pestilence.	cutscenes/myths/MYTH_10.xml	cutscene
+sfx/myths/MYTH_CATACOMBS_01_1.ogg	myths	speech	6.600000	1	44100	291060	matched	Learn the tale at the Catacombs, if you choose to travel to the Underworld.	cutscenes/myths/MYTH_CATACOMBS_01.xml	cutscene
+sfx/myths/MYTH_CATACOMBS_01_2.ogg	myths	speech	4.900000	1	44100	216090	matched	A Realm on the Edge of Existence, Hidden from the Radiant Sun.	cutscenes/myths/MYTH_CATACOMBS_01.xml	cutscene
+sfx/myths/MYTH_CATACOMBS_01_3.ogg	myths	speech	6.100000	1	44100	269010	matched	Where the Magic of Mana rules. Where Life and Death are Equals.	cutscenes/myths/MYTH_CATACOMBS_01.xml	cutscene
+sfx/myths/MYTH_CATACOMBS_02_1.ogg	myths	speech	6.400000	1	44100	282240	matched	Heed the words of warning at the Catacombs, if you choose to travel to the Underworld.	cutscenes/myths/MYTH_CATACOMBS_02.xml	cutscene
+sfx/myths/MYTH_CATACOMBS_02_2.ogg	myths	speech	6.900000	1	44100	304290	matched	A Perilous Realm Corrupted and Defiled by the Greediness of Mortals.	cutscenes/myths/MYTH_CATACOMBS_02.xml	cutscene
+sfx/myths/MYTH_CATACOMBS_02_3.ogg	myths	speech	5.100000	1	44100	224910	matched	The Wellspring of Mana. Now Unbound, Untethered.	cutscenes/myths/MYTH_CATACOMBS_02.xml	cutscene
+sfx/myths/MYTH_CATACOMBS_03_1.ogg	myths	speech	6.400000	1	44100	282240	matched	Go through the Gate of Mist at the Catacombs, if you choose to travel to the Underworld.	cutscenes/myths/MYTH_CATACOMBS_03.xml	cutscene
+sfx/myths/MYTH_CATACOMBS_03_2.ogg	myths	speech	5.200000	1	44100	229320	matched	A Realm of Immeasurable Power, Bound with Existence itself.	cutscenes/myths/MYTH_CATACOMBS_03.xml	cutscene
+sfx/myths/MYTH_CATACOMBS_03_3.ogg	myths	speech	6.800000	1	44100	299880	matched	A Key to Everlasting Life. A Way to Alter the Strands of Fate.	cutscenes/myths/MYTH_CATACOMBS_03.xml	cutscene
+sfx/myths/MYTH_TOMB_01_1.ogg	myths	speech	2.800000	1	44100	123480	matched	Here lies the immortal king.	cutscenes/myths/MYTH_TOMB_01.xml	cutscene
+sfx/myths/MYTH_TOMB_01_2.ogg	myths	speech	2.800000	1	44100	123480	matched	May he never see again.	cutscenes/myths/MYTH_TOMB_01.xml	cutscene
+sfx/myths/MYTH_TOMB_01_3.ogg	myths	speech	7.700000	1	44100	339570	matched	For all is lost if he lays his eyes on our innocent people again.	cutscenes/myths/MYTH_TOMB_01.xml	cutscene
+sfx/myths/MYTH_TOMB_02_1.ogg	myths	speech	3.200000	1	44100	141120	matched	Here lies the immortal king.	cutscenes/myths/MYTH_TOMB_02.xml	cutscene
+sfx/myths/MYTH_TOMB_02_2.ogg	myths	speech	2.600000	1	44100	114660	matched	May he never walk again.	cutscenes/myths/MYTH_TOMB_02.xml	cutscene
+sfx/myths/MYTH_TOMB_02_3.ogg	myths	speech	5.100000	1	44100	224910	matched	For all is lost if he strides over the earth again.	cutscenes/myths/MYTH_TOMB_02.xml	cutscene
+sfx/myths/MYTH_TOMB_03_1.ogg	myths	speech	2.700000	1	44100	119070	matched	Here lies the immortal king.	cutscenes/myths/MYTH_TOMB_03.xml	cutscene
+sfx/myths/MYTH_TOMB_03_2.ogg	myths	speech	2.500000	1	44100	110250	matched	May he never speak again.	cutscenes/myths/MYTH_TOMB_03.xml	cutscene
+sfx/myths/MYTH_TOMB_03_3.ogg	myths	speech	5.900000	1	44100	260190	matched	For all is lost if he poisons the air with his lies again.	cutscenes/myths/MYTH_TOMB_03.xml	cutscene
+sfx/outro/OUTRO_1.ogg	outro	speech	3.710181	1	44100	163619	matched	So I escaped... And left everything behind.	cutscenes/outro/OUTRO.xml	cutscene
+sfx/outro/OUTRO_2.ogg	outro	speech	0.934150	1	44100	41196	matched	Again.	cutscenes/outro/OUTRO.xml	cutscene
+sfx/outro/OUTRO_3.ogg	outro	speech	1.939660	1	44100	85539	matched	There was the accident of course.	cutscenes/outro/OUTRO.xml	cutscene
+sfx/outro/OUTRO_4.ogg	outro	speech	2.127687	1	44100	93831	matched	Something wrong with the escape pod thruster.	cutscenes/outro/OUTRO.xml	cutscene
+sfx/outro/OUTRO_5.ogg	outro	speech	3.087868	1	44100	136175	matched	I lost my arm.	cutscenes/outro/OUTRO.xml	cutscene
+sfx/outro/OUTRO_6.ogg	outro	speech	1.749592	1	44100	77157	matched	But that was only the beginning...	cutscenes/outro/OUTRO.xml	cutscene
+sfx/pet-hub/after_all_keys_01.ogg	pet-hub	speech	0.772290	1	44100	34058	review-audio			
+sfx/pet-hub/after_all_keys_02.ogg	pet-hub	speech	2.406803	1	44100	106140	review-audio			
+sfx/pet-hub/after_all_keys_03.ogg	pet-hub	speech	1.383129	1	44100	60996	review-audio			
+sfx/pet-hub/after_all_keys_04.ogg	pet-hub	speech	2.577370	1	44100	113662	review-audio			
+sfx/pet-hub/after_all_keys_05.ogg	pet-hub	speech	1.858413	1	44100	81956	review-audio			
+sfx/pet-hub/after_all_keys_06.ogg	pet-hub	speech	2.242245	1	44100	98883	review-audio			
+sfx/pet-hub/after_all_keys_07.ogg	pet-hub	speech	2.077914	1	44100	91636	review-audio			
+sfx/pet-hub/after_first_key_01.ogg	pet-hub	speech	2.226621	1	44100	98194	review-audio			
+sfx/pet-hub/after_first_key_02.ogg	pet-hub	speech	1.606213	1	44100	70834	review-audio			
+sfx/pet-hub/after_first_key_03.ogg	pet-hub	speech	1.164286	1	44100	51345	review-audio			
+sfx/pet-hub/after_first_key_04.ogg	pet-hub	speech	2.063968	1	44100	91021	review-audio			
+sfx/pet-hub/after_first_key_05.ogg	pet-hub	speech	0.603379	1	44100	26609	review-audio			
+sfx/pet-hub/after_first_key_06.ogg	pet-hub	speech	1.682698	1	44100	74207	review-audio			
+sfx/pet-hub/after_first_key_07.ogg	pet-hub	speech	1.818662	1	44100	80203	review-audio			
+sfx/pet-hub/after_first_key_08.ogg	pet-hub	speech	2.165034	1	44100	95478	review-audio			
+sfx/pet-hub/after_first_key_09.ogg	pet-hub	speech	2.685533	1	44100	118432	review-audio			
+sfx/pet-hub/after_first_key_10.ogg	pet-hub	speech	2.893741	1	44100	127614	matched	Hurry! Please hurry! Friend!	scripts/markers/pet-hub-marker-forest-circle.nut	script-context
+sfx/pet-hub/after_forging_sonar_01.ogg	pet-hub	speech	1.703923	1	44100	75143	matched	Who's such a good boy? You are!	stages/pet-stages/pet-hub.stage	script-context
+sfx/pet-hub/after_forging_sonar_02.ogg	pet-hub	speech	1.436259	1	44100	63339	matched	Who's such a good boy? You are!	stages/pet-stages/pet-hub.stage	script-context
+sfx/pet-hub/after_forging_sonar_03.ogg	pet-hub	speech	4.268299	1	44100	188232	matched	Now you will need to go and install the sonar to your ''Link Tower''. No biting.	stages/pet-stages/pet-hub.stage	script-context
+sfx/pet-hub/after_forging_sonar_04.ogg	pet-hub	speech	1.292676	1	44100	57007	matched	Then dig and fetch!	stages/pet-stages/pet-hub.stage	script-context
+sfx/pet-hub/after_forging_sonar_05.ogg	pet-hub	speech	0.945669	1	44100	41704	matched	Come back soon!	stages/pet-stages/pet-hub.stage	script-context
+sfx/pet-hub/after_n_first_puzzles_01.ogg	pet-hub	speech	0.859864	1	44100	37920	matched	Have you missed us?	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/after_n_first_puzzles_02.ogg	pet-hub	speech	2.057052	1	44100	90716	matched	Sorry for not introducing us.[BREAK2]Barbaric!	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/after_n_first_puzzles_03.ogg	pet-hub	speech	1.817868	1	44100	80168	matched	We are OSIRIS!	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/after_n_first_puzzles_04.ogg	pet-hub	speech	1.619705	1	44100	71429	matched	Our intelligence cannot be matched!	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/after_n_first_puzzles_05.ogg	pet-hub	speech	1.878866	1	44100	82858	matched	Don't even try.	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/after_n_first_puzzles_06.ogg	pet-hub	speech	2.251383	1	44100	99286	matched	Funny human! So funny.	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/after_n_first_puzzles_07.ogg	pet-hub	speech	1.821995	1	44100	80350	matched	But back to seriousness.	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/after_n_first_puzzles_08.ogg	pet-hub	speech	3.477551	1	44100	153360	matched	Forge yourself a Sonar toolkit!	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/after_n_first_puzzles_09.ogg	pet-hub	speech	2.601587	1	44100	114730	matched	Such a primitive human tool.	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/after_n_first_puzzles_10.ogg	pet-hub	speech	0.858458	1	44100	37858	matched	Try it!	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/at_half_progress_01.ogg	pet-hub	speech	1.035329	1	44100	45658	review-audio			
+sfx/pet-hub/at_half_progress_02.ogg	pet-hub	speech	2.372585	1	44100	104631	review-audio			
+sfx/pet-hub/at_half_progress_03.ogg	pet-hub	speech	0.927460	1	44100	40901	review-audio			
+sfx/pet-hub/at_half_progress_04.ogg	pet-hub	speech	1.473878	1	44100	64998	review-audio			
+sfx/pet-hub/at_half_progress_05.ogg	pet-hub	speech	2.617052	1	44100	115412	review-audio			
+sfx/pet-hub/at_half_progress_06.ogg	pet-hub	speech	2.216327	1	44100	97740	review-audio			
+sfx/pet-hub/at_half_progress_07.ogg	pet-hub	speech	0.818844	1	44100	36111	review-audio			
+sfx/pet-hub/at_half_progress_08.ogg	pet-hub	speech	1.408413	1	44100	62111	review-audio			
+sfx/pet-hub/at_half_progress_09.ogg	pet-hub	speech	0.917075	1	44100	40443	review-audio			
+sfx/pet-hub/at_half_progress_10.ogg	pet-hub	speech	1.757664	1	44100	77513	review-audio			
+sfx/pet-hub/banana_01.ogg	pet-hub	speech	2.126712	1	44100	93788	review-audio			
+sfx/pet-hub/banana_02.ogg	pet-hub	speech	1.863424	1	44100	82177	review-audio			
+sfx/pet-hub/banana_03.ogg	pet-hub	speech	1.213787	1	44100	53528	review-audio			
+sfx/pet-hub/banana_04.ogg	pet-hub	speech	1.414785	1	44100	62392	review-audio			
+sfx/pet-hub/doghouse_01.ogg	pet-hub	speech	0.751383	1	44100	33136	matched	[CYAN]Hello human!	actors/objects/dog-house.xml	script-context
+sfx/pet-hub/first_enter_01.ogg	pet-hub	speech	1.681950	1	44100	74174	matched	Hello, human! Welcome!	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/first_enter_02.ogg	pet-hub	speech	1.118254	1	44100	49315	matched	Are you worthy?	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/first_enter_03.ogg	pet-hub	speech	1.054671	1	44100	46511	matched	Let's find out!	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/first_enter_04.ogg	pet-hub	speech	3.070658	1	44100	135416	matched	Go to these coordinates on the big island, and dig.	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/first_enter_05.ogg	pet-hub	speech	1.550136	1	44100	68361	matched	Come back with the treasure.	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/first_enter_06.ogg	pet-hub	speech	1.129660	1	44100	49818	matched	Be a good boy.	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/first_pet_after_01.ogg	pet-hub	speech	1.485079	1	44100	65492	matched	It's not a very good pet.	stages/pet-stages/pet-hub.stage	script-context
+sfx/pet-hub/first_pet_after_02_1.ogg	pet-hub	speech	1.206667	1	44100	53214	matched	Like some humans.	stages/pet-stages/pet-hub.stage	script-context
+sfx/pet-hub/first_pet_after_02_2.ogg	pet-hub	speech	1.360544	1	44100	60000	matched	We like you.	stages/pet-stages/pet-hub.stage	script-context
+sfx/pet-hub/first_pet_after_03.ogg	pet-hub	speech	0.838254	1	44100	36967	matched	Such a good boy!	stages/pet-stages/pet-hub.stage	script-context
+sfx/pet-hub/first_pet_after_04.ogg	pet-hub	speech	1.846463	1	44100	81429	matched	You deserve a belly rub.	stages/pet-stages/pet-hub.stage	script-context
+sfx/pet-hub/first_pet_after_05.ogg	pet-hub	speech	1.976077	1	44100	87145	matched	But you can find better pets.	stages/pet-stages/pet-hub.stage	script-context
+sfx/pet-hub/first_pet_after_06.ogg	pet-hub	speech	1.109501	1	44100	48929	matched	Then come back to us.	stages/pet-stages/pet-hub.stage	script-context
+sfx/pet-hub/first_pet_after_07.ogg	pet-hub	speech	1.078209	1	44100	47549	matched	He will miss us.	stages/pet-stages/pet-hub.stage	script-context
+sfx/pet-hub/first_pet_before_01.ogg	pet-hub	speech	0.927619	1	44100	40908	matched	Hello again human!	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/first_pet_before_02.ogg	pet-hub	speech	1.710159	1	44100	75418	matched	You did well.[BREAK2]So smart!	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/first_pet_before_03.ogg	pet-hub	speech	1.491043	1	44100	65755	matched	Are you comfortable?[BREAK2]Are you fed?	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/first_pet_before_04.ogg	pet-hub	speech	1.152177	1	44100	50811	matched	Would you like to be scratched?	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/first_pet_before_05.ogg	pet-hub	speech	2.486463	1	44100	109653	matched	Let's get back to more urgent matters.	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/first_pet_before_06.ogg	pet-hub	speech	2.893084	1	44100	127585	matched	Make yourself a pet.[BREAK2]Have a pet!	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/full_circle_complete_01.ogg	pet-hub	speech	0.981995	1	44100	43306	matched	Well done!	scripts/markers/pet-hub-marker-forest-circle.nut	script-context
+sfx/pet-hub/full_circle_complete_02.ogg	pet-hub	speech	3.100794	1	44100	136745	matched	You've completed the circle!	scripts/markers/pet-hub-marker-forest-circle.nut	script-context
+sfx/pet-hub/full_circle_complete_03.ogg	pet-hub	speech	1.002290	1	44100	44201	matched	You wanna a biscuit?	scripts/markers/pet-hub-marker-forest-circle.nut	script-context
+sfx/pet-hub/full_circle_complete_04.ogg	pet-hub	speech	2.599660	1	44100	114645	matched	A new teleporter has just appeared!	scripts/markers/pet-hub-marker-forest-circle.nut	script-context
+sfx/pet-hub/full_circle_complete_05.ogg	pet-hub	speech	1.753968	1	44100	77350	matched	Step into it! It's fine!	scripts/markers/pet-hub-marker-forest-circle.nut	script-context
+sfx/pet-hub/full_circle_complete_06.ogg	pet-hub	speech	1.803583	1	44100	79538	matched	Go and find a key.	scripts/markers/pet-hub-marker-forest-circle.nut	script-context
+sfx/pet-hub/full_circle_complete_07.ogg	pet-hub	speech	0.970952	1	44100	42819	matched	It's very important!	scripts/markers/pet-hub-marker-forest-circle.nut	script-context
+sfx/pet-hub/full_circle_complete_08.ogg	pet-hub	speech	1.113878	1	44100	49122	matched	Now go!	scripts/markers/pet-hub-marker-forest-circle.nut	script-context
+sfx/pet-hub/full_circle_intro_01.ogg	pet-hub	speech	2.080091	1	44100	91732	matched	Good job buddy!	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/full_circle_intro_02.ogg	pet-hub	speech	2.712449	1	44100	119619	matched	Now you must complete the full circle.	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/full_circle_intro_03.ogg	pet-hub	speech	2.313039	1	44100	102005	matched	Now you must complete the full circle.	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/full_circle_intro_04.ogg	pet-hub	speech	3.378050	1	44100	148972	matched	Don't question it![BREAK2]But we still love you!	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/full_circle_intro_05.ogg	pet-hub	speech	3.777415	1	44100	166584	matched	You can complete the circles in any order you like.	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/full_circle_intro_06.ogg	pet-hub	speech	2.146667	1	44100	94668	matched	Yes. You do need to do that first.	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/full_circle_intro_07.ogg	pet-hub	speech	2.163288	1	44100	95401	matched	After that we'll take you to a trip!	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/full_circle_intro_08.ogg	pet-hub	speech	2.762381	1	44100	121821	matched	Everyone is very excited![BREAK2]Can't wait!	scripts/markers/pet-hub-marker-main-entry.nut	script-context
+sfx/pet-hub/hub_second_floor_01.ogg	pet-hub	speech	2.568254	1	44100	113260	review-audio			
+sfx/pet-hub/hub_second_floor_02.ogg	pet-hub	speech	2.330658	1	44100	102782	review-audio			
+sfx/pet-hub/hub_second_floor_03.ogg	pet-hub	speech	1.031746	1	44100	45500	review-audio			
+sfx/pet-hub/hub_second_floor_04.ogg	pet-hub	speech	1.877914	1	44100	82816	review-audio			
+sfx/pet-hub/hub_second_floor_05.ogg	pet-hub	speech	2.372381	1	44100	104622	review-audio			
+sfx/pet-hub/hub_second_floor_06.ogg	pet-hub	speech	2.464286	1	44100	108675	review-audio			
+sfx/pet-hub/hub_second_floor_07.ogg	pet-hub	speech	2.172200	1	44100	95794	review-audio			
+sfx/pet-hub/hub_second_floor_08.ogg	pet-hub	speech	2.358594	1	44100	104014	review-audio			
+sfx/pet-hub/mainframe_entry_01.ogg	pet-hub	speech	0.927120	1	44100	40886	review-audio			
+sfx/pet-hub/mainframe_entry_02.ogg	pet-hub	speech	2.197914	1	44100	96928	review-audio			
+sfx/pet-hub/mainframe_entry_03.ogg	pet-hub	speech	3.879161	1	44100	171071	review-audio			
+sfx/pet-hub/mainframe_entry_04.ogg	pet-hub	speech	2.619093	1	44100	115502	review-audio			
+sfx/pet-hub/mainframe_entry_05.ogg	pet-hub	speech	3.607370	1	44100	159085	review-audio			
+sfx/pet-hub/mainframe_entry_06.ogg	pet-hub	speech	2.100204	1	44100	92619	review-audio			
+sfx/pet-hub/mainframe_entry_07.ogg	pet-hub	speech	1.902540	1	44100	83902	review-audio			
+sfx/pet-hub/mainframe_entry_08.ogg	pet-hub	speech	2.199002	1	44100	96976	review-audio			
+sfx/pet-hub/mainframe_entry_09.ogg	pet-hub	speech	3.067075	1	44100	135258	review-audio			
+sfx/pet-hub/mainframe_entry_10.ogg	pet-hub	speech	1.714127	1	44100	75593	review-audio			
+sfx/pet-hub/mainframe_entry_11.ogg	pet-hub	speech	1.466213	1	44100	64660	review-audio			
+sfx/pet-hub/mainframe_entry_12.ogg	pet-hub	speech	1.821950	1	44100	80348	review-audio			
+sfx/pet-hub/mainframe_entry_13.ogg	pet-hub	speech	2.048322	1	44100	90331	review-audio			
+sfx/pet-hub/mainframe_entry_14.ogg	pet-hub	speech	2.220952	1	44100	97944	review-audio			
+sfx/pet-hub/reward_01.ogg	pet-hub	speech	1.933129	1	44100	85251	matched	Excellent work! We're so proud of you!	dysmantle/pet-stage-praises.xml	xml-sequence
+sfx/pet-hub/reward_02.ogg	pet-hub	speech	1.822834	1	44100	80387	matched	Stellar job! We knew you could do it!	dysmantle/pet-stage-praises.xml	xml-sequence
+sfx/pet-hub/reward_03.ogg	pet-hub	speech	2.017211	1	44100	88959	matched	Way to go! You're showing real improvement!	dysmantle/pet-stage-praises.xml	xml-sequence
+sfx/pet-hub/reward_04.ogg	pet-hub	speech	1.644218	1	44100	72510	matched	You've got it! You're one clever boy!	dysmantle/pet-stage-praises.xml	xml-sequence
+sfx/pet-hub/reward_05.ogg	pet-hub	speech	1.716281	1	44100	75688	matched	Good job, buddy! You're doing great!	dysmantle/pet-stage-praises.xml	xml-sequence
+sfx/pet-hub/reward_06.ogg	pet-hub	speech	1.077075	1	44100	47499	matched	You're such a smart boy!	dysmantle/pet-stage-praises.xml	xml-sequence
+sfx/pet-hub/reward_07.ogg	pet-hub	speech	1.648254	1	44100	72688	matched	That's it! You are so smart!	dysmantle/pet-stage-praises.xml	xml-sequence
+sfx/pet-hub/reward_08.ogg	pet-hub	speech	1.621088	1	44100	71490	matched	Atta boy! You're really getting it!	dysmantle/pet-stage-praises.xml	xml-sequence
+sfx/pet-hub/reward_09.ogg	pet-hub	speech	1.582993	1	44100	69810	matched	Keep going, you're on the right track!	dysmantle/pet-stage-praises.xml	xml-sequence
+sfx/pet-hub/reward_10.ogg	pet-hub	speech	1.680907	1	44100	74128	matched	That's my good boy! Well done!	dysmantle/pet-stage-praises.xml	xml-sequence
+sfx/pet-hub/reward_11.ogg	pet-hub	speech	1.449796	1	44100	63936	matched	You're a fast learner, aren't you?	dysmantle/pet-stage-praises.xml	xml-sequence
+sfx/pet-hub/reward_12.ogg	pet-hub	speech	1.741882	1	44100	76817	matched	Fantastic job, you're a star!	dysmantle/pet-stage-praises.xml	xml-sequence
+sfx/pet-hub/reward_13.ogg	pet-hub	speech	1.098163	1	44100	48429	matched	What a clever boy you are!	dysmantle/pet-stage-praises.xml	xml-sequence
+sfx/pet-hub/reward_14.ogg	pet-hub	speech	1.649909	1	44100	72761	matched	You're nailing it, keep up the good work!	dysmantle/pet-stage-praises.xml	xml-sequence
+sfx/pet-hub/reward_15.ogg	pet-hub	speech	2.228753	1	44100	98288	matched	Outstanding! We can see how hard you're trying!	dysmantle/pet-stage-praises.xml	xml-sequence
+sfx/pet-hub/reward_16.ogg	pet-hub	speech	1.747302	1	44100	77056	matched	Bravo! You're making progress!	dysmantle/pet-stage-praises.xml	xml-sequence
+sfx/pet-hub/reward_17.ogg	pet-hub	speech	1.319909	1	44100	58208	matched	Yes, that's the spirit!	dysmantle/pet-stage-praises.xml	xml-sequence
+sfx/pet-hub/reward_18.ogg	pet-hub	speech	1.763537	1	44100	77772	matched	You're doing brilliantly, keep pushing!	dysmantle/pet-stage-praises.xml	xml-sequence
+sfx/pet-hub/reward_19.ogg	pet-hub	speech	1.979909	1	44100	87314	matched	Look at you go! You're doing splendidly!	dysmantle/pet-stage-praises.xml	xml-sequence
+sfx/pet-hub/reward_20.ogg	pet-hub	speech	1.768912	1	44100	78009	matched	Who's the best buddy? You are!	dysmantle/pet-stage-praises.xml	xml-sequence
+sfx/pet-hub/reward_21.ogg	pet-hub	speech	2.271995	1	44100	100195	matched	That's my champ! Showing real talent there!	dysmantle/pet-stage-praises.xml	xml-sequence
+sfx/pet-hub/reward_22.ogg	pet-hub	speech	1.411882	1	44100	62264	matched	You're a champ! Keep it up!	dysmantle/pet-stage-praises.xml	xml-sequence
+sfx/pet-hub/reward_23.ogg	pet-hub	speech	1.687800	1	44100	74432	matched	You're doing so well, keep going!	dysmantle/pet-stage-praises.xml	xml-sequence
+sfx/pet-hub/reward_24.ogg	pet-hub	speech	1.850091	1	44100	81589	matched	Superb job! Such a good boy!	dysmantle/pet-stage-praises.xml	xml-sequence
+sfx/pet-hub/reward_25.ogg	pet-hub	speech	1.471406	1	44100	64889	matched	Very good! Well done!	dysmantle/pet-stage-praises.xml	xml-sequence
+sfx/pet-hub/reward_26.ogg	pet-hub	speech	1.839252	1	44100	81111	matched	What a good job! You've earned your treat!	dysmantle/pet-stage-praises.xml	xml-sequence
+sfx/pet-hub/reward_27.ogg	pet-hub	speech	1.563379	1	44100	68945	matched	Good boy! Enjoy the treat!	dysmantle/pet-stage-praises.xml	xml-sequence
+sfx/pet-hub/reward_28.ogg	pet-hub	speech	2.109705	1	44100	93038	matched	You are so smart! We appreciate you!	dysmantle/pet-stage-praises.xml	xml-sequence
+sfx/pet-hub/reward_come_back_to_us.ogg	pet-hub	speech	1.352426	1	44100	59642	review-audio			
+sfx/pet-hub/upload_complete_01.ogg	pet-hub	speech	1.758707	1	44100	77559	review-audio			
+sfx/pet-hub/upload_complete_02.ogg	pet-hub	speech	2.417052	1	44100	106592	review-audio			
+sfx/pet-hub/upload_complete_03.ogg	pet-hub	speech	2.464082	1	44100	108666	review-audio			
+sfx/pet-hub/upload_complete_04.ogg	pet-hub	speech	1.326122	1	44100	58482	review-audio			
+sfx/pet-hub/upload_complete_05.ogg	pet-hub	speech	3.570000	1	44100	157437	review-audio			
+sfx/radio/ABOUT_MANA_1.ogg	radio	speech	7.493991	1	44100	330485	matched	Our scientists at Fort Knowledge are working relentlessly to fully understand the phenomena around Mana. Do not disturb their work.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/ABOUT_MANA_2.ogg	radio	speech	9.076576	1	44100	400277	matched	The Mining Company has now excavated an estimated 5% of the Mana reserves. We already have more than enough for our needs. We should not be greedy.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/ABOUT_MANA_3.ogg	radio	speech	7.071293	1	44100	311844	matched	Mana has brought us unimaginable prosperity. But should we share this with the rest of the world? I say: not yet.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/AVOID_COORDINATES.ogg	radio	speech	6.384082	1	44100	281538	matched	Avoid the coordinates E13 and U7 at all cost. Do not enter.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/BE_KIND.ogg	radio	speech	6.787823	1	44100	299343	matched	Be kind to your Neighbour. We are all in this together. All misbehavior will be severely punished.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/CAPERNAUM_MESSAGE_1.ogg	radio	speech	2.967551	1	44100	130869	matched	Special message for the dear habitants of Capernaum.	dysmantle/radio-broadcasts.xml	xml-explicit
+sfx/radio/CAPERNAUM_MESSAGE_2.ogg	radio	speech	6.813175	1	44100	300461	matched	Your mighty walls will keep the monsters at bay. Sleep tightly. You are safe and loved.	dysmantle/radio-broadcasts.xml	xml-explicit
+sfx/radio/COBALT_MANUAL.ogg	radio	speech	5.721020	1	44100	252297	matched	Please remain indoors, and refer to your Cobalt manual, page 27, for instructions.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/CROWN_IS_WELL.ogg	radio	speech	8.518503	1	44100	375666	matched	There have been rumors about my well-being, and it is true I haven't shown myself in public for a long time. But rest assured I am well and capable.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/CURFEW.ogg	radio	speech	7.172540	1	44100	316309	matched	The curfew has been extended. Conduct your travel and business during daytime hours only. Be safe.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/DARKEST_HOUR.ogg	radio	speech	7.090136	1	44100	312675	matched	In our darkest hour I implore you to stay vigilant. We WILL emerge from this stronger than ever.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/DO_NOT_CROSS_CROWN.ogg	radio	speech	6.677868	1	44100	294494	matched	This is a friendly reminder. Know this. Borealis awaits everyone who crosses the [EMOJI=crown] Crown.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/ESCAPE_POD_FUEL_CELLS.ogg	radio	speech	10.442789	1	44100	460527	matched	It's been a week since the last working escape pod left. There is still one pod left, but we have uninstalled the fuel cells just in case. Do not use the pod.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/EVACUATION_STATUS.ogg	radio	speech	5.904104	1	44100	260371	matched	All working evacuation transports are outbound. Please keep calm, and wait for the maintenance.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/EXCAVATION_ILLEGAL.ogg	radio	speech	7.319592	1	44100	322794	matched	All excavation projects are hereby prohibited. Continuing excavations is considered a hostile act against the [EMOJI=crown] Crown.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/FOUR_HORSEMEN_DEPLOYED.ogg	radio	speech	8.519116	1	44100	375693	matched	Our best and last line of defense, the Quadrumvirate, has been deployed to protect you, and those closest to you. Have no Fear.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/GATHERING_POINTS.ogg	radio	speech	8.120658	1	44100	358121	matched	Gathering points for the evacuation have been established. Please move to your designated area. Take only what you need.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/GREAT_MOUNTAIN_BURNING.ogg	radio	speech	8.106803	1	44100	357510	matched	And as it were, a great mountain burning with fire was cast into the sea, and the third part of the ships were destroyed.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/HOSTILE_ATTACKS.ogg	radio	speech	9.480952	1	44100	418110	matched	There have been reports of hostile attacks in multiple areas of the Island. These are falsehoods perpetrated by antagonistic forces in our midst. Have no Fear.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/INCIDENT_ISOLATION.ogg	radio	speech	6.848005	1	44100	301997	matched	I think it is clear that the Incidents are not isolated anymore. This cannot be contained, but we can still fight it.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/ISLAND_FALLEN.ogg	radio	speech	5.826009	1	44100	256927	matched	The Island has fallen. Am I too to fall? Am I to leave this haven of my rest?	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/LEAVE_OF_ABSENSE.ogg	radio	speech	5.688163	1	44100	250848	matched	With my inevitable leave of absence looming in, I hope you understand why I had to do what I've done.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/MANA_EFFECTS.ogg	radio	speech	8.471497	1	44100	373593	matched	Our society is built on the four discovered Mana Effects. When the rest of the world entered the atomic age, we were already a million steps ahead.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/MANA_EFFECT_1_1.ogg	radio	speech	6.356417	1	44100	280318	matched	The First Mana Effect: the Heat. With the right catalyst, Mana produces heat without losing its mass.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/MANA_EFFECT_1_2.ogg	radio	speech	6.407075	1	44100	282552	matched	This may not sound like much, but this powers our industry and keeps us warm. An infinite source of energy.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/MANA_EFFECT_2_1.ogg	radio	speech	8.078458	1	44100	356260	matched	The Second Mana Effect: Cornucopia. In layman's terms, Mana can be used to transform any substance into any other substance.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/MANA_EFFECT_2_2.ogg	radio	speech	6.989592	1	44100	308241	matched	But forget the ancient island legends, the effect requires fine-tuned digital electronics of the modern age. The Fabricators.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/MANA_EFFECT_3_1.ogg	radio	speech	8.572245	1	44100	378036	matched	The Third Mana Effect: The Temporal Shift. When mana is heated to high temperatures, nearby observers experience sudden shifts in time.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/MANA_EFFECT_3_2.ogg	radio	speech	5.562993	1	44100	245328	matched	All experimentation on this effect is prohibited. Let's not meddle with the structures of time.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/MANA_EFFECT_4_1.ogg	radio	speech	7.556712	1	44100	333251	matched	Regarding the Fourth Mana Effect. As you know, we cannot disclose the fourth effect, but we should not ignore and forget it.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/MANA_EFFECT_4_2.ogg	radio	speech	4.390658	1	44100	193628	matched	You should keep your distance to Mana and only allow trained professionals to handle it.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/MARTIAL_LAW.ogg	radio	speech	7.804626	1	44100	344184	matched	Martial law has been declared to cover the western part of the island. We will have the situation under control in no time.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/NO_OUTSIDERS.ogg	radio	speech	7.200045	1	44100	317522	matched	We should not lead [EMOJI=snake] Snakes into our Garden. Do not disclose the location of our beloved Island to any outsider.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/NO_SELFISH_ACTIONS.ogg	radio	speech	4.781701	1	44100	210873	matched	In our time of Need and Want, there is no place for selfish actions.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/PALE_PROTOCOL.ogg	radio	speech	8.368594	1	44100	369055	matched	Repeat. The Pale Protocol is in motion. Refer to your Cobalt Manual, and await further instructions from the [EMOJI=crown] Crown.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/PERMANENT_REST_PILLS.ogg	radio	speech	8.161882	1	44100	359939	matched	You should have already received your Amber Pill Container. Do not be afraid to use it. It will provide you permanent rest.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/PRIVATE_SHELTERS_1.ogg	radio	speech	7.970907	1	44100	351517	matched	To those of you thinking of building your private underground shelters, I say this: Is that really something that will help your Neighbors?	dysmantle/radio-broadcasts.xml	xml-explicit
+sfx/radio/PRIVATE_SHELTERS_2.ogg	radio	speech	4.606327	1	44100	203139	matched	Or is it an act of pure selfishness? Something that only a [EMOJI=snake] Snake would do?	dysmantle/radio-broadcasts.xml	xml-explicit
+sfx/radio/PROSPEROUS_COMMUNITY.ogg	radio	speech	6.155760	1	44100	271469	matched	Our community is stronger and more prosperous than ever. There is no room for [EMOJI=snake] Snakes here.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/QUARANTINE.ogg	radio	speech	6.458050	1	44100	284800	matched	The Quarantine is now declared to cover the whole island. Do not leave your house under any circumstance.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/RAIDING_PARTIES_CRUSHED.ogg	radio	speech	4.974082	1	44100	219357	matched	The [EMOJI=crown] Crown has crushed the raiding parties. Do not steal from your [GREEN]Neighbour[WHITE].	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/RATIONING.ogg	radio	speech	8.409206	1	44100	370846	matched	A system of rationing has been put in place. We still have an abundance of food and supplies, but we need to conserve our strength for later.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/SAFE_TRANSIT.ogg	radio	speech	3.235782	1	44100	142698	verify-variants	Everyone will be provided safe transit as soon as possible.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/SECURITY_CHECKPOINTS.ogg	radio	speech	9.013787	1	44100	397508	matched	Security checkpoints have been established throughout the Island. Prepare to show your ID. All non-essential travel is prohibited.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/SUPPLY_DROPS.ogg	radio	speech	5.358798	1	44100	236323	matched	We are finally getting supply drops from the Motherland allies. Hang in tight. Have no Fear.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/SURREAL_SHELTER_1.ogg	radio	speech	3.035420	1	44100	133862	matched	Remember the [EMOJI=crown]Crown. Do not forget.	actors/objects/home-radio-surreal-shelter.xml	script-context
+sfx/radio/SYMPTOMS.ogg	radio	speech	6.540499	1	44100	288436	matched	If you exhibit symptoms described in the Green Pamphlet, call for authorities, and stay in place.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/UNKNOWN_PLANT_LIFE.ogg	radio	speech	7.062630	1	44100	311462	matched	If you encounter ANY unknown plant-life, please stay back, and report the location to the Liquidators.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/UNLIKELY_TRUTH.ogg	radio	speech	6.924580	1	44100	305374	matched	I know not many will believe my story, but it is the unlikely truth. But none of it matters soon. The end is nigh.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/UNMARKED_BOATS.ogg	radio	speech	7.337460	1	44100	323582	matched	We've had reports of unmarked boats on southern shores. Please report any further sightings straight to the [EMOJI=crown] Crown.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/WALL_MAINTENANCE.ogg	radio	speech	7.667211	1	44100	338124	matched	The Maintenance is now conducting a scheduled inspection of the Wall systems. You will need to comply with their orders.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/WELCOME_TO_UNDERCROWN_1.ogg	radio	speech	5.166077	1	44100	227824	matched	Everyone who has chosen to stay on our island of hope is welcome to seek shelter at the [EMOJI=crown] Undercrown.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/WELCOME_TO_UNDERCROWN_2.ogg	radio	speech	4.231791	1	44100	186622	matched	The gates of [EMOJI=crown] Undercrown are now open. Welcome, my children.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/WELCOME_TO_UNDERCROWN_3.ogg	radio	speech	5.605714	1	44100	247212	matched	The gates of [EMOJI=crown] Undercrown are now sealed. May you find solace inside our unyielding fortress.	dysmantle/radio-broadcasts.xml	xml-sequence
+sfx/radio/radio-placeholder.ogg	radio	placeholder-review	0.650272	1	44100	28677	review-audio			
+sfx/radio/radio-sent-from-crown-station.ogg	radio	speech	4.301837	1	44100	189711	matched	This is an automated recording sent from K23, the [EMOJI=crown] Crown Station.	dysmantle/radio-broadcasts.xml	xml-explicit
+sfx/radio/static-noise.ogg	radio	effect-or-silence	3.918367	1	44100	172800	review-audio			
+sfx/synth/alphabet-01.ogg	synth	synth-reference	0.573583	1	44100	25295	inferred	A	Asset name	inferred-letter
+sfx/synth/alphabet-02.ogg	synth	synth-reference	0.487551	1	44100	21501	inferred	B	Asset name	inferred-letter
+sfx/synth/alphabet-03.ogg	synth	synth-reference	0.688299	1	44100	30354	inferred	C	Asset name	inferred-letter
+sfx/synth/alphabet-04.ogg	synth	synth-reference	0.616621	1	44100	27193	inferred	D	Asset name	inferred-letter
+sfx/synth/alphabet-05.ogg	synth	synth-reference	0.559206	1	44100	24661	inferred	E	Asset name	inferred-letter
+sfx/synth/alphabet-06.ogg	synth	synth-reference	0.530590	1	44100	23399	inferred	F	Asset name	inferred-letter
+sfx/synth/alphabet-07.ogg	synth	synth-reference	0.702630	1	44100	30986	inferred	G	Asset name	inferred-letter
+sfx/synth/alphabet-08.ogg	synth	synth-reference	0.616576	1	44100	27191	inferred	H	Asset name	inferred-letter
+sfx/synth/alphabet-09.ogg	synth	synth-reference	0.516213	1	44100	22765	inferred	I	Asset name	inferred-letter
+sfx/synth/alphabet-10.ogg	synth	synth-reference	0.717007	1	44100	31620	inferred	J	Asset name	inferred-letter
+sfx/synth/alphabet-11.ogg	synth	synth-reference	0.688254	1	44100	30352	inferred	K	Asset name	inferred-letter
+sfx/synth/alphabet-12.ogg	synth	synth-reference	0.717007	1	44100	31620	inferred	L	Asset name	inferred-letter
+sfx/synth/alphabet-13.ogg	synth	synth-reference	0.659592	1	44100	29088	inferred	M	Asset name	inferred-letter
+sfx/synth/alphabet-14.ogg	synth	synth-reference	0.702630	1	44100	30986	inferred	N	Asset name	inferred-letter
+sfx/synth/alphabet-15.ogg	synth	synth-reference	0.688299	1	44100	30354	inferred	O	Asset name	inferred-letter
+sfx/synth/alphabet-16.ogg	synth	synth-reference	0.659615	1	44100	29089	inferred	P	Asset name	inferred-letter
+sfx/synth/alphabet-17.ogg	synth	synth-reference	0.788662	1	44100	34780	inferred	Q	Asset name	inferred-letter
+sfx/synth/alphabet-18.ogg	synth	synth-reference	0.630907	1	44100	27823	inferred	R	Asset name	inferred-letter
+sfx/synth/alphabet-19.ogg	synth	synth-reference	0.573583	1	44100	25295	inferred	S	Asset name	inferred-letter
+sfx/synth/alphabet-20.ogg	synth	synth-reference	0.673968	1	44100	29722	inferred	T	Asset name	inferred-letter
+sfx/synth/alphabet-21.ogg	synth	synth-reference	0.587914	1	44100	25927	inferred	U	Asset name	inferred-letter
+sfx/synth/alphabet-22.ogg	synth	synth-reference	0.534172	1	44100	23557	inferred	V	Asset name	inferred-letter
+sfx/synth/alphabet-23.ogg	synth	synth-reference	0.656032	1	44100	28931	inferred	W	Asset name	inferred-letter
+sfx/synth/alphabet-24.ogg	synth	synth-reference	0.756417	1	44100	33358	inferred	X	Asset name	inferred-letter
+sfx/synth/alphabet-25.ogg	synth	synth-reference	0.663175	1	44100	29246	inferred	Y	Asset name	inferred-letter
+sfx/synth/alphabet-26.ogg	synth	synth-reference	0.598662	1	44100	26401	inferred	Z	Asset name	inferred-letter
+sfx/synth/testing-1.ogg	synth	synth-reference	7.919048	1	44100	349230	review-audio			

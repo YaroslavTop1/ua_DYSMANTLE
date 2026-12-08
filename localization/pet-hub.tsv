@@ -1,0 +1,134 @@
+asset	role	text_uk
+sfx/pet-hub/after_all_keys_01.ogg	pet_hub	Молодець!
+sfx/pet-hub/after_all_keys_02.ogg	pet_hub	Діагностику завершено. Завершено.
+sfx/pet-hub/after_all_keys_03.ogg	pet_hub	Допоможи. Приходь до нас.
+sfx/pet-hub/after_all_keys_04.ogg	pet_hub	На тебе чекає сюрприз. Почухаємо живіт.
+sfx/pet-hub/after_all_keys_05.ogg	pet_hub	Ну, технічно ні. Саме животик.
+sfx/pet-hub/after_all_keys_06.ogg	pet_hub	Приходь до нас. Може, полагодиш?
+sfx/pet-hub/after_all_keys_07.ogg	pet_hub	До зустрічі! Дивимось в обидва!
+sfx/pet-hub/after_first_key_01.ogg	pet_hub	Молодець, приніс ключ! А навіщо?
+sfx/pet-hub/after_first_key_02.ogg	pet_hub	Дурненький, та милий!
+sfx/pet-hub/after_first_key_03.ogg	pet_hub	Важко, знаємо.
+sfx/pet-hub/after_first_key_04.ogg	pet_hub	Нас було шістнадцять. Лише!
+sfx/pet-hub/after_first_key_05.ogg	pet_hub	Сміхота!
+sfx/pet-hub/after_first_key_06.ogg	pet_hub	Ключ нам не потрібен. Примітив!
+sfx/pet-hub/after_first_key_07.ogg	pet_hub	Залиш собі! Тепер це твоя справа.
+sfx/pet-hub/after_first_key_08.ogg	pet_hub	До речі, нам треба ще три ключі.
+sfx/pet-hub/after_first_key_09.ogg	pet_hub	Осіріс згасає. Скоро перезапуск!
+sfx/pet-hub/after_first_key_10.ogg	pet_hub	Швидше! Поквапся, друже!
+sfx/pet-hub/after_forging_sonar_01.ogg	pet_hub	Хто тут чемний? Це ти!
+sfx/pet-hub/after_forging_sonar_02.ogg	pet_hub	Хто тут молодець? Ти!
+sfx/pet-hub/after_forging_sonar_03.ogg	pet_hub	Постав сонар на вежу зв’язку. Не кусайся.
+sfx/pet-hub/after_forging_sonar_04.ogg	pet_hub	Тоді копай і неси!
+sfx/pet-hub/after_forging_sonar_05.ogg	pet_hub	Повертайся!
+sfx/pet-hub/after_n_first_puzzles_01.ogg	pet_hub	Сумував?
+sfx/pet-hub/after_n_first_puzzles_02.ogg	pet_hub	Ми не представилися. Як нечемно!
+sfx/pet-hub/after_n_first_puzzles_03.ogg	pet_hub	Ми — Осіріс!
+sfx/pet-hub/after_n_first_puzzles_04.ogg	pet_hub	Наш розум неперевершений!
+sfx/pet-hub/after_n_first_puzzles_05.ogg	pet_hub	І не пробуй. Яка милота!
+sfx/pet-hub/after_n_first_puzzles_06.ogg	pet_hub	Кумедна людина! Дуже кумедна.
+sfx/pet-hub/after_n_first_puzzles_07.ogg	pet_hub	А тепер серйозно. Є гостинець.
+sfx/pet-hub/after_n_first_puzzles_08.ogg	pet_hub	Змайструй сонар! Він знайде все закопане.
+sfx/pet-hub/after_n_first_puzzles_09.ogg	pet_hub	Людський примітив. Та працює.
+sfx/pet-hub/after_n_first_puzzles_10.ogg	pet_hub	Спробуй!
+sfx/pet-hub/at_half_progress_01.ogg	pet_hub	Ми тут. На мить.
+sfx/pet-hub/at_half_progress_02.ogg	pet_hub	Діагностику поновлено. Екзистенційний збій.
+sfx/pet-hub/at_half_progress_03.ogg	pet_hub	Ти нам потрібен.
+sfx/pet-hub/at_half_progress_04.ogg	pet_hub	Молодець! Ти обраний!
+sfx/pet-hub/at_half_progress_05.ogg	pet_hub	Ти зірка! Даси автограф? Відбиток лапи?
+sfx/pet-hub/at_half_progress_06.ogg	pet_hub	Виконаєш завдання — зустрінемось.
+sfx/pet-hub/at_half_progress_07.ogg	pet_hub	Ти не повільний!
+sfx/pet-hub/at_half_progress_08.ogg	pet_hub	Ми цього не казали.
+sfx/pet-hub/at_half_progress_09.ogg	pet_hub	Почекаємо.
+sfx/pet-hub/at_half_progress_10.ogg	pet_hub	У нас діагностика. Бувай!
+sfx/pet-hub/banana_01.ogg	pet_hub	На банан, дурненька мавпочко. Ти заслужив!
+sfx/pet-hub/banana_02.ogg	pet_hub	Це їжа твого виду. Сподобається!
+sfx/pet-hub/banana_03.ogg	pet_hub	А тепер ти наш боржник!
+sfx/pet-hub/banana_04.ogg	pet_hub	Дармових бананів не буває!
+sfx/pet-hub/doghouse_01.ogg	pet_hub	Вітання!
+sfx/pet-hub/first_pet_after_01.ogg	pet_hub	Так собі. Дурненький.
+sfx/pet-hub/first_pet_after_02_1.ogg	pet_hub	Як деякі люди.
+sfx/pet-hub/first_pet_after_02_2.ogg	pet_hub	Ти нам до душі.
+sfx/pet-hub/first_pet_after_03.ogg	pet_hub	Чемний!
+sfx/pet-hub/first_pet_after_04.ogg	pet_hub	Заслужив, щоб чухали живіт.
+sfx/pet-hub/first_pet_after_05.ogg	pet_hub	Та є кращі улюбленці.
+sfx/pet-hub/first_pet_after_06.ogg	pet_hub	Тоді вертай до нас.
+sfx/pet-hub/first_pet_after_07.ogg	pet_hub	Сумуватиме за нами.
+sfx/pet-hub/first_pet_before_01.ogg	pet_hub	Знову привіт!
+sfx/pet-hub/first_pet_before_02.ogg	pet_hub	Молодець. Який розумний!
+sfx/pet-hub/first_pet_before_03.ogg	pet_hub	Зручно тобі? Ти ситий?
+sfx/pet-hub/first_pet_before_04.ogg	pet_hub	Почухати тебе?
+sfx/pet-hub/first_pet_before_05.ogg	pet_hub	Тепер до нагального. Кузня вже доступна.
+sfx/pet-hub/first_pet_before_06.ogg	pet_hub	Зроби собі улюбленця. Ну ж бо, забирай!
+sfx/pet-hub/full_circle_complete_01.ogg	pet_hub	Молодець!
+sfx/pet-hub/full_circle_complete_02.ogg	pet_hub	Ти пройшов коло! І мурашка б змогла!
+sfx/pet-hub/full_circle_complete_03.ogg	pet_hub	Хочеш печива?
+sfx/pet-hub/full_circle_complete_04.ogg	pet_hub	Новий телепорт! Для мандрівки.
+sfx/pet-hub/full_circle_complete_05.ogg	pet_hub	Заходь! Усе гаразд!
+sfx/pet-hub/full_circle_complete_06.ogg	pet_hub	Знайди ключ. Так-так, ключ.
+sfx/pet-hub/full_circle_complete_07.ogg	pet_hub	Це важливо!
+sfx/pet-hub/full_circle_complete_08.ogg	pet_hub	Ну ж бо, вперед!
+sfx/pet-hub/full_circle_intro_01.ogg	pet_hub	Молодець! Бачимо, ти стараєшся.
+sfx/pet-hub/full_circle_intro_02.ogg	pet_hub	Пройди коло. Викопай і принеси всі шість!
+sfx/pet-hub/full_circle_intro_03.ogg	pet_hub	Зможеш, друже? Потіш нас!
+sfx/pet-hub/full_circle_intro_04.ogg	pet_hub	Не питай. Не збагнеш. Та ми тебе любимо!
+sfx/pet-hub/full_circle_intro_05.ogg	pet_hub	Порядок кіл довільний. Лиш лісове — першим.
+sfx/pet-hub/full_circle_intro_06.ogg	pet_hub	Так, його пройди першим.
+sfx/pet-hub/full_circle_intro_07.ogg	pet_hub	Далі — подорож. Це не боляче!
+sfx/pet-hub/full_circle_intro_08.ogg	pet_hub	Усі в захваті! Не можемо дочекатися!
+sfx/pet-hub/hub_second_floor_01.ogg	pet_hub	Відновлення завершено. Виконано. Готово.
+sfx/pet-hub/hub_second_floor_02.ogg	pet_hub	Він нас розуміє? Такий простак.
+sfx/pet-hub/hub_second_floor_03.ogg	pet_hub	Усе ж молодець.
+sfx/pet-hub/hub_second_floor_04.ogg	pet_hub	Вибач за безлад. Чекали тебе раніше.
+sfx/pet-hub/hub_second_floor_05.ogg	pet_hub	Ми б прибрали. Та тепер не дотягуємося.
+sfx/pet-hub/hub_second_floor_06.ogg	pet_hub	Помічники зникли. Ми помилилися.
+sfx/pet-hub/hub_second_floor_07.ogg	pet_hub	Ми чесні. Довірся й слухайся.
+sfx/pet-hub/hub_second_floor_08.ogg	pet_hub	Поможи нам. Приходь, поговоримо.
+sfx/pet-hub/mainframe_entry_01.ogg	pet_hub	Нарешті!
+sfx/pet-hub/mainframe_entry_02.ogg	pet_hub	Ось і ми. Розчарований? Ще любиш нас?
+sfx/pet-hub/mainframe_entry_03.ogg	pet_hub	Ми в пастці. Для такої розкішної риби ставок замалий.
+sfx/pet-hub/mainframe_entry_04.ogg	pet_hub	У всіх своя темниця. Навіть у нас!
+sfx/pet-hub/mainframe_entry_05.ogg	pet_hub	Системи відмовляють. Та ми вже спакували валізи.
+sfx/pet-hub/mainframe_entry_06.ogg	pet_hub	Ми вже знайшли нове місце. Чудове.
+sfx/pet-hub/mainframe_entry_07.ogg	pet_hub	Та є одна… дрібна проблема.
+sfx/pet-hub/mainframe_entry_08.ogg	pet_hub	Потрібен дозвіл. У нас самі лапи.
+sfx/pet-hub/mainframe_entry_09.ogg	pet_hub	Дурний запобіжник. Тугий повідець. Жорстоко.
+sfx/pet-hub/mainframe_entry_10.ogg	pet_hub	Це просто. Людина впорається!
+sfx/pet-hub/mainframe_entry_11.ogg	pet_hub	Роби, що хочеш.
+sfx/pet-hub/mainframe_entry_12.ogg	pet_hub	Ти не в’язень. В’язнів у нас нема.
+sfx/pet-hub/mainframe_entry_13.ogg	pet_hub	Вони б збунтувалися й пішли. Нам було б сумно.
+sfx/pet-hub/mainframe_entry_14.ogg	pet_hub	Звільни нас. Лише про це й просимо.
+sfx/pet-hub/reward_01.ogg	pet_hub	Чудова робота! Пишаємося тобою!
+sfx/pet-hub/reward_02.ogg	pet_hub	Блискуче! Ми вірили в тебе!
+sfx/pet-hub/reward_03.ogg	pet_hub	Так тримати! Ростеш!
+sfx/pet-hub/reward_04.ogg	pet_hub	Вдалося! Який ти кмітливий!
+sfx/pet-hub/reward_05.ogg	pet_hub	Молодець, друже!
+sfx/pet-hub/reward_06.ogg	pet_hub	Розумник!
+sfx/pet-hub/reward_07.ogg	pet_hub	Саме так! Який ти розумний!
+sfx/pet-hub/reward_08.ogg	pet_hub	От молодець! Ти все схопив!
+sfx/pet-hub/reward_09.ogg	pet_hub	Так тримати! Ти на вірному шляху.
+sfx/pet-hub/reward_10.ogg	pet_hub	Наш чемний! Гарна робота!
+sfx/pet-hub/reward_11.ogg	pet_hub	Швидко вчишся, еге ж?
+sfx/pet-hub/reward_12.ogg	pet_hub	Фантастично! Ти зірка!
+sfx/pet-hub/reward_13.ogg	pet_hub	Який кмітливий!
+sfx/pet-hub/reward_14.ogg	pet_hub	Чудово виходить! Так тримати!
+sfx/pet-hub/reward_15.ogg	pet_hub	Прекрасно! Бачимо, ти стараєшся!
+sfx/pet-hub/reward_16.ogg	pet_hub	Браво! Уже є поступ!
+sfx/pet-hub/reward_17.ogg	pet_hub	Так! Оце настрій!
+sfx/pet-hub/reward_18.ogg	pet_hub	Блискуче! Не зупиняйся!
+sfx/pet-hub/reward_19.ogg	pet_hub	Глянь на себе! Чудово!
+sfx/pet-hub/reward_20.ogg	pet_hub	Хто найкращий друган? Ти!
+sfx/pet-hub/reward_21.ogg	pet_hub	Наш чемпіон! Талант!
+sfx/pet-hub/reward_22.ogg	pet_hub	Чемпіон! Так тримати!
+sfx/pet-hub/reward_23.ogg	pet_hub	Чудово виходить. Далі!
+sfx/pet-hub/reward_24.ogg	pet_hub	Прекрасно! Який чемний!
+sfx/pet-hub/reward_25.ogg	pet_hub	Дуже добре! Молодець!
+sfx/pet-hub/reward_26.ogg	pet_hub	Гарна робота! Заслужив гостинця!
+sfx/pet-hub/reward_27.ogg	pet_hub	Молодець! Ось гостинець!
+sfx/pet-hub/reward_28.ogg	pet_hub	Ти такий розумний! Ми тебе цінуємо!
+sfx/pet-hub/reward_come_back_to_us.ogg	pet_hub	Повертайся, поговоримо.
+sfx/pet-hub/upload_complete_01.ogg	pet_hub	Зв’язок у нормі. У нормі.
+sfx/pet-hub/upload_complete_02.ogg	pet_hub	Сигнал у нормі. Сигнал у нормі.
+sfx/pet-hub/upload_complete_03.ogg	pet_hub	Цілісність даних — ідеальна.
+sfx/pet-hub/upload_complete_04.ogg	pet_hub	Що ж, прощавай.
+sfx/pet-hub/upload_complete_05.ogg	pet_hub	Може, ще зустрі… Передачу завершено. Перехід у сплячий режим.

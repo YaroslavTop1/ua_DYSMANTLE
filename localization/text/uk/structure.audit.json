@@ -1,0 +1,23 @@
+{
+  "source_rows": 5558,
+  "translation_rows": 5558,
+  "matching_row_ids_and_order": true,
+  "source_keys": 5556,
+  "translation_keys": 5556,
+  "missing_source_keys": [],
+  "additional_keys": [],
+  "empty_for_nonempty_source": [],
+  "unchanged_with_english_words_review": [
+    "TIME_FORMAT"
+  ],
+  "different_tokens_review": [],
+  "empty_translation_rows": [],
+  "source_duplicate_ids": [
+    "Seed Bag",
+    "Steel Locker"
+  ],
+  "translation_duplicate_ids": [
+    "Seed Bag",
+    "Steel Locker"
+  ]
+}
